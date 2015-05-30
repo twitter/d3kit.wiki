@@ -20,15 +20,15 @@ Getter Functions:
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
-* **data([data set])** - 
+* **data([data array])** - 
 * **options([options object])** -
-* **margin()** - 
-* **offset()** - 
-* **width()** - 
-* **height()** - 
-* **dimension()** - 
-* **autoResize()** - 
-* **autoResizeDetection()** - 
+* **margin([margin object])** - 
+* **offset([?])** - 
+* **width([chart-width number])** - 
+* **height([chart-height number])** - 
+* **dimension([chart-dimensions array])** - 
+* **autoResize([auto-resize boolean])** - 
+* **autoResizeDetection([auto-resize-method string])** - 
 * **autoResizeToAspectRatio()** -
 
     // functions
