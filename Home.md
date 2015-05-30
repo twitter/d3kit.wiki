@@ -8,6 +8,36 @@ Here are a few things d3Kit provides for you
 
 Skelton provides the core **d3Kit** functionality.
 
+Getter Functions:
+
+* **getCustomEventNames()**
+* getDispatcher:
+* getInnerWidth:
+* getInnerHeight:
+* getLayerOrganizer:
+* getRootG:
+* getSvg:
+
+    // getter & setter
+    data: data,
+    options: options,
+    margin: margin,
+    offset: offset,
+    width: width,
+    height: height,
+    dimension: dimension,
+    autoResize: autoResize,
+    autoResizeDetection: autoResizeDetection,
+    autoResizeToAspectRatio: autoResizeToAspectRatio,
+
+    // functions
+    hasData: hasData,
+    hasNonZeroArea: hasNonZeroArea,
+    mixin: mixin,
+    resizeToFitContainer: resizeToFitContainer,
+    resizeToAspectRatio: resizeToAspectRatio
+
+
 **d3Kit.Chartlet**
 
 **d3Kit.LayerOrganizer**
