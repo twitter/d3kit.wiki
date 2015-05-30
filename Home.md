@@ -18,17 +18,18 @@ Getter Functions:
 * **getRootG()** - returns the root <g> element, to which you will append the rest of the chart elements.
 * **getSvg()** - returns the charts <svg> element.
 
-    // getter & setter
-    data: data,
-    options: options,
-    margin: margin,
-    offset: offset,
-    width: width,
-    height: height,
-    dimension: dimension,
-    autoResize: autoResize,
-    autoResizeDetection: autoResizeDetection,
-    autoResizeToAspectRatio: autoResizeToAspectRatio,
+If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
+
+* **data([data set])** - 
+* **options([options object])** -
+* **margin()** - 
+* **offset()** - 
+* **width()** - 
+* **height()** - 
+* **dimension()** - 
+* **autoResize()** - 
+* **autoResizeDetection()** - 
+* **autoResizeToAspectRatio()** -
 
     // functions
     hasData: hasData,
