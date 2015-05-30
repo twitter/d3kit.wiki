@@ -10,13 +10,13 @@ Skelton provides the core **d3Kit** functionality.
 
 Getter Functions:
 
-* **getCustomEventNames()**
-* getDispatcher:
-* getInnerWidth:
-* getInnerHeight:
-* getLayerOrganizer:
-* getRootG:
-* getSvg:
+* **getCustomEventNames()** return the list of custom events 
+* **getDispatcher()**
+* **getInnerWidth()**
+* **getInnerHeight()**
+* **getLayerOrganizer()**
+* **getRootG()** 
+* **getSvg()**
 
     // getter & setter
     data: data,
