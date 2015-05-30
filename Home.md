@@ -15,8 +15,8 @@ Getter Functions:
 * **getInnerWidth()** - returns the width of the chart, less the left and right margin values.
 * **getInnerHeight()** - returns the height of the chart, less the top and bottom margin values.
 * **getLayerOrganizer()** - returns the charts internal layer organizer.
-* **getRootG()** - returns root 'g' element, to which you will append the rest of the chart elements.
-* **getSvg()** - returns the charts 'svg' element.
+* **getRootG()** - returns the root <g> element, to which you will append the rest of the chart elements.
+* **getSvg()** - returns the charts <svg> element.
 
     // getter & setter
     data: data,
