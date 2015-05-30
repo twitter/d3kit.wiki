@@ -10,13 +10,13 @@ Skelton provides the core **d3Kit** functionality.
 
 Getter Functions:
 
-* **getCustomEventNames()** - return the list of custom events specified and chart construction.
-* **getDispatcher()** - get chart internal event dispatcher.
-* **getInnerWidth()** - get the width of the chart, less the margin values.
-* **getInnerHeight()** - get the height of the chart, less the margin values.
-* **getLayerOrganizer()** - get the charts internal layer organizer.
-* **getRootG()** - get charts the root 'g' element, to which you will append the rest of the chart elements.
-* **getSvg()** - get the charts 'svg' element.
+* **getCustomEventNames()** - returns the list of custom events passed to the chart constructor.
+* **getDispatcher()** - returns the chart's internal event dispatcher.
+* **getInnerWidth()** - returns the width of the chart, less the left and right margin values.
+* **getInnerHeight()** - returns the height of the chart, less the top and bottom margin values.
+* **getLayerOrganizer()** - returns the charts internal layer organizer.
+* **getRootG()** - returns root 'g' element, to which you will append the rest of the chart elements.
+* **getSvg()** - returns the charts 'svg' element.
 
     // getter & setter
     data: data,
