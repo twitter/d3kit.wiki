@@ -19,6 +19,32 @@ Creating a skeleton does all the basic groundwork for you. By calling ```new d3K
 
 ### d3Kit.LayerOrganizer
 
-> High-level description
+A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily. For example,
+
+```
+var layers = new d3Kit.LayerOrganizer(d3.select('svg'));
+layers.create([{'highlight': 'cursor'}, {'graph': ['axis','content']}]);
+```
+
+will give you
+
+```
+<svg>
+  <g class="highlight-layer">
+    <g class="cursor-layer"></g>
+  </g>
+  <g class="graph-layer">
+    <g class="axis-layer"></g>
+    <g class="content-layer"></g>
+  </g>
+</svg>
+```
+
+and you can access a d3 selection of each layer by its name.
+
+```
+layers.get('highlight.cursor');
+layers.get('graph');
+```
 
 Please see [[API Reference]] for more details

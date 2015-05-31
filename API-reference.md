@@ -4,7 +4,7 @@
 
 #### Getter functions
 
-* (skeleton.getCustomEventNames)[Skeleton#getCustomEventNames] - returns the list of custom events passed to the chart constructor.
+* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events passed to the chart constructor.
 * skeleton.getDispatcher() - returns the chart's internal event dispatcher.
 * skeleton.getInnerWidth() - returns the width of the chart, less the left and right margin values.
 * skeleton.getInnerHeight() - returns the height of the chart, less the top and bottom margin values.

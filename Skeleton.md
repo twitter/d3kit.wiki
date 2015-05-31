@@ -2,7 +2,7 @@
 
 ## d3Kit.Skeleton
 
-Skelton provides the core **d3Kit** functionality.
+Skeleton provides the core **d3Kit** functionality.
 
 ### Getter functions
 
@@ -15,8 +15,8 @@ Returns the list of custom events passed to the chart constructor.
 * **getInnerWidth()** - returns the width of the chart, less the left and right margin values.
 * **getInnerHeight()** - returns the height of the chart, less the top and bottom margin values.
 * **getLayerOrganizer()** - returns the charts internal layer organizer.
-* **getRootG()** - returns the root <g> element, to which you will append the rest of the chart elements.
-* **getSvg()** - returns the charts <svg> element.
+* **getRootG()** - returns a d3 selection that is the root <g> element, to which you will append the rest of the chart elements.
+* **getSvg()** - returns a d3 selection that is the charts <svg> element.
 
 ### Getter/Setter functions
 
