@@ -6,7 +6,7 @@ Skelton provides the core **d3Kit** functionality.
 
 ### Getter functions
 
-<a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.<b>getCustomEventNames()</b>()
+<a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.<b>getCustomEventNames()</b>
 
 Returns the list of custom events passed to the chart constructor.
 

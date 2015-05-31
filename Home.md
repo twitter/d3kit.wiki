@@ -4,9 +4,12 @@ Here are a few things d3Kit provides for you:
 
 ### d3Kit.Skeleton
 
-Scaffold for your chart. Creating a skeleton give all the basic necessary foundation for you. Given a dom element (usually ```<div>```), it does the following tasks:
+Creating a skeleton does all the basic groundwork for you. Given a dom element (usually a ```<div>```), it does the following tasks:
 
-* creates svg,
+* Creates ```<svg>``` in side the ```<div>```
+* Creates ```<g>``` within the ```<svg>``` using d3's [margin convention](http://bl.ocks.org/mbostock/3019563). This ```<g>``` is called the root G and can be accessed via skeleton.getRootG() function.
+* Creates an event dispatcher using d3.dispatch for this skeleton.
+* When auto-resize is enabled, will dispatch ```resize``` event when the container size changes. It can listen to either ```window``` or DOM's ```resize``` event based on your settings.
 
 ### d3Kit.Chartlet
 
