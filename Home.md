@@ -2,6 +2,8 @@
 
 Please read [Getting started guide](Getting-started) for how to use d3Kit in your project and see [[API Reference]] for full documentation.
 
+[[Gallery]] is also a good place to browse examples.
+
 At a glance, here are a few things d3Kit provides for you:
 
 ### [d3Kit.Skeleton](Skeleton)
