@@ -21,13 +21,8 @@ Groundwork tasks include, but not limited to:
 
 ### [d3Kit.LayerOrganizer](LayerOrganizer)
 
-A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command. For example,
-
-```
-var layers = new d3Kit.LayerOrganizer(d3.select('svg'));
-layers.create([{'highlight': 'cursor'}, {'graph': ['axis','content']}]);
-```
+A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command.
 
 [read more...](LayerOrganizer)
 
-Please see [[API Reference]] for more details
+Please see [[API Reference]] for more details.
