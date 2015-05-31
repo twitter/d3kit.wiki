@@ -4,47 +4,30 @@ Here are a few things d3Kit provides for you:
 
 ### d3Kit.Skeleton
 
-Creating a skeleton does all the basic groundwork for you. By calling ```new d3Kit.Skeleton(element)``` (element is usually a ```<div>```), the following tasks are performed:
+Creating a skeleton does all the basic groundwork for you before creating any chart.
+Groundwork tasks include, but not limited to:
 
-* Creates ```<svg>``` in side the ```element```
-* Creates ```<g>``` within the ```<svg>``` using d3's [margin convention](http://bl.ocks.org/mbostock/3019563). This ```<g>``` is called the root ```<g>``` and can be accessed via skeleton.getRootG() function.
-* Creates an event dispatcher using d3.dispatch for this skeleton.
-* Provide function for setting the dimension, margin, etc.
-* When auto-resize is enabled, will dispatch ```resize``` event when the container size changes.
+* Setup the chart according to d3's [margin convention](http://bl.ocks.org/mbostock/3019563)
+* Support auto-resizing
 * and many more...
+
+[read more...](Skeleton)
 
 ### d3Kit.Chartlet
 
 > High-level description
 
+[read more...](Chartlet)
+
 ### d3Kit.LayerOrganizer
 
-A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily. For example,
+A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command. For example,
 
 ```
 var layers = new d3Kit.LayerOrganizer(d3.select('svg'));
 layers.create([{'highlight': 'cursor'}, {'graph': ['axis','content']}]);
 ```
 
-will give you
-
-```
-<svg>
-  <g class="highlight-layer">
-    <g class="cursor-layer"></g>
-  </g>
-  <g class="graph-layer">
-    <g class="axis-layer"></g>
-    <g class="content-layer"></g>
-  </g>
-</svg>
-```
-
-and you can access a d3 selection of each layer by its name.
-
-```
-layers.get('highlight.cursor');
-layers.get('graph');
-```
+[read more...](LayerOrganizer)
 
 Please see [[API Reference]] for more details
