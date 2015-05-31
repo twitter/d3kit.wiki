@@ -1,10 +1,10 @@
 > [Wiki](Home) ▸ **API Reference**
 
-### d3Kit.Skeleton
+## d3Kit.Skeleton
 
 #### Getter functions
 
-* skeleton.getCustomEventNames() - returns the list of custom events passed to the chart constructor.
+* (skeleton.getCustomEventNames)[Skeleton#getCustomEventNames] - returns the list of custom events passed to the chart constructor.
 * skeleton.getDispatcher() - returns the chart's internal event dispatcher.
 * skeleton.getInnerWidth() - returns the width of the chart, less the left and right margin values.
 * skeleton.getInnerHeight() - returns the height of the chart, less the top and bottom margin values.
@@ -35,7 +35,7 @@ If a value is passed these functions set the specified interval variable, otherw
 * skeleton.resizeToFitContainer: resize the ```<svg>``` to fit its container
 * skeleton.resizeToAspectRatio: resize the ```<svg>``` to meet specified aspect ratio
 
-### d3Kit.LayerOrganizer
+## d3Kit.LayerOrganizer
 
 * new d3Kit.LayerOrganizer() - construct a layer organizer for the specified container
 * layers.create(...) - create layers of ```<g>``` within the container
