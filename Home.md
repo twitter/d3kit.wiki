@@ -12,4 +12,4 @@ High-level description
 
 ### d3Kit.LayerOrganizer
 
-Please see [API Reference]
+Please see [[API Reference]]
