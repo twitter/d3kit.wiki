@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **API Reference**
+
 ## d3Kit.Skeleton
 
 ### Getter functions

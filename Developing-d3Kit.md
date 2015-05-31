@@ -1,4 +1,4 @@
-To develop D3Kit:
+> [Wiki](Home) ▸ **Developing d3Kit**
 
 ### One-time setup
 
