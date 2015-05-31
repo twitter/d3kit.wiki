@@ -33,7 +33,7 @@ layers.get('highlight.cursor'); // a d3 selection of <g class="cursor-layer"></g
 
 <a name="constructor" href="LayerOrganizer#constructor">#</a> new **d3Kit.LayerOrganizer**(*container*)
 
-Construct a layer organizer for the specified ```container```. ```container``` is a d3 selection.
+Construct a layer organizer for the specified ```container```. ```container``` is a d3 selection of one ```<svg>``` or ```<g>```.
 
 <a name="create" href="LayerOrganizer#create">#</a> layers.**create**(*config*)
 

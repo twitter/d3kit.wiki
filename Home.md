@@ -2,7 +2,7 @@
 
 Here are a few things d3Kit provides for you:
 
-### d3Kit.Skeleton
+### [d3Kit.Skeleton](Skeleton)
 
 Creating a skeleton does all the basic groundwork for you before creating any chart.
 Groundwork tasks include, but not limited to:
@@ -13,13 +13,13 @@ Groundwork tasks include, but not limited to:
 
 [read more...](Skeleton)
 
-### d3Kit.Chartlet
+### [d3Kit.Chartlet](Chartlet)
 
 > High-level description
 
 [read more...](Chartlet)
 
-### d3Kit.LayerOrganizer
+### [d3Kit.LayerOrganizer](LayerOrganizer)
 
 A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command. For example,
 

@@ -8,15 +8,15 @@ Creating a skeleton does all the basic groundwork for you before creating any ch
 * Creates ```<g>``` within the ```<svg>``` using d3's [margin convention](http://bl.ocks.org/mbostock/3019563). This ```<g>``` is called the root ```<g>``` and can be accessed via skeleton.getRootG() function.
 * Creates an event dispatcher using d3.dispatch for this skeleton.
 * Provide function for setting the dimension, margin, etc.
-* When auto-resize is enabled, will dispatch ```resize``` event when the container size changes.
+* When auto-resize is enabled, will dispatch *resize* event when the container size changes.
 
 ### Getter functions
 
-<a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.<b>getCustomEventNames()</b>
+<a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.**getCustomEventNames**()
 
 Returns the list of custom events passed to the chart constructor.
 
-* **getCustomEventNames()** - returns the list of custom events passed to the chart constructor.
+* **getCustomEventNames()** - Returns the list of custom events passed to the chart constructor.
 * **getDispatcher()** - returns the chart's internal event dispatcher.
 * **getInnerWidth()** - returns the width of the chart, less the left and right margin values.
 * **getInnerHeight()** - returns the height of the chart, less the top and bottom margin values.
