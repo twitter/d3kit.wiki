@@ -19,7 +19,7 @@ Groundwork tasks include, but not limited to:
 
 ### [d3Kit.Chartlet](Chartlet)
 
-> High-level description
+The chartlets are chart components which can be used across different charts.  You can specify ***d3*** style properties each time you use a chartlet, and chartlets dispatch events.
 
 [read more...](Chartlet)
 
