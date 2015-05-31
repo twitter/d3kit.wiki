@@ -1,6 +1,8 @@
 **d3Kit** is a lightweight scaffold for building components with [d3.js](http://d3js.org/). After working on various projects, we found ourselves implementing the same block of code over and over to set the dimension, dispatch events, manage auto-resizing, etc. These repetitive tasks are extracted into d3Kit for everyone's sake.
 
-Here are a few things d3Kit provides for you:
+Please read [Getting started guide](Getting-started) for how to use d3Kit in your project and see [[API Reference]] for full documentation.
+
+At a glance, here are a few things d3Kit provides for you:
 
 ### [d3Kit.Skeleton](Skeleton)
 
@@ -24,5 +26,3 @@ Groundwork tasks include, but not limited to:
 A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command.
 
 [read more...](LayerOrganizer)
-
-Please see [[API Reference]] for more details.
