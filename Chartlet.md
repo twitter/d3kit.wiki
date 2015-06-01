@@ -57,9 +57,12 @@ function CircleChartlet() {
 
 ### Using a charlet:
 
-The following paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties are abstracted and that the chartlet's ```enter()```, ```update()```, and ```exit()``` methods are called by the containing chart.
+The following paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties provide abstracted access to these values inside the chartlet.  The the chartlet's ```enter()```, ```update()```, and ```exit()``` methods are called during those phases the containing chart.
 
 ```javascript
+var radiusScale = d3.scale.linear().range([10, 50]);
+var colorScale = d3.scale.category20();
+
 var circles = CircleChartlet()
   .property('radius', function(d, i) {return radiusScale(d.size);})
   .property('color', function(d, i) {return colorScale(i);});
@@ -92,8 +95,13 @@ nodes
 
 ### Getter functions:
 
-* **getDispatcher()** - Returns the chartlets's internal event dispatcher.
-* **getCustomEvents()** - Returns the list of custom events passed to the chart constructor. {{NOTE: should rename this to getCustomEventNames}}
+<a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
+
+Returns the chartlets's internal event dispatcher.  This dispatcher is d3.dispatch.
+
+<a name="getCustomEvents" href="Chartlet#getCustomEvents">#</a> chartlet.**getCustomEvents()**
+
+Returns the list of custom events which a given chartlet might dispatch.
 
 * **getPropertyValue(<property-name string>, [datum object], [index number])** - Returns the value of a named property.  An option datum and index may be specified.
 * **property(<property-name string>)** - Returns a function, which when called with a datum and index, will return the value for the name property.
