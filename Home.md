@@ -9,7 +9,7 @@ At a glance, here are a few things d3Kit provides for you:
 ### [d3Kit.Skeleton](Skeleton)
 
 Creating a skeleton does all the basic groundwork for you before creating any chart.
-Groundwork tasks include, but not limited to:
+Groundwork tasks include, but are not limited to:
 
 * Setup the chart according to d3's [margin convention](http://bl.ocks.org/mbostock/3019563)
 * Support auto-resizing
@@ -19,7 +19,7 @@ Groundwork tasks include, but not limited to:
 
 ### [d3Kit.Chartlet](Chartlet)
 
-The chartlets are chart components which can be used across different charts.  You can specify ***d3*** style properties each time you use a chartlet, and chartlets dispatch events.
+The chartlets are components which can be used across different charts.  You can specify d3 style properties for each instance of a chartlet, and chartlets can dispatch events.
 
 [read more...](Chartlet)
 
