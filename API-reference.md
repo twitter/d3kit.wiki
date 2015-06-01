@@ -4,36 +4,43 @@
 
 #### Getter functions
 
-* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the names of custom events that this skeleton can dispatch.
-* [skeleton.getDispatcher](Skeleton#getDispatcher) - returns the skeleton's internal event dispatcher.
-* [skeleton.getInnerWidth](Skeleton#getInnerWidth) - returns the width of the skeleton without margin.
-* [skeleton.getInnerHeight](Skeleton#getInnerHeight) - returns the height of the skeleton without margin.
-* [skeleton.getLayerOrganizer](Skeleton#getLayerOrganizer) - returns the skeleton's LayerOrganizer.
-* [skeleton.getRootG](Skeleton#getRootG) - returns the skeleton's root ```<g>``` element.
-* [skeleton.getSvg](Skeleton#getSvg) - returns the skeleton's ```<svg>``` element.
+* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - return the names of custom events that this skeleton can dispatch.
+* [skeleton.getDispatcher](Skeleton#getDispatcher) - return the skeleton's internal event dispatcher.
+* [skeleton.getInnerWidth](Skeleton#getInnerWidth) - return the width of the skeleton without margin.
+* [skeleton.getInnerHeight](Skeleton#getInnerHeight) - return the height of the skeleton without margin.
+* [skeleton.getLayerOrganizer](Skeleton#getLayerOrganizer) - return the skeleton's LayerOrganizer.
+* [skeleton.getRootG](Skeleton#getRootG) - return the skeleton's root ```<g>``` element.
+* [skeleton.getSvg](Skeleton#getSvg) - return the skeleton's ```<svg>``` element.
 
 #### Getter/Setter functions
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
-* skeleton.data([data array])** -
-* skeleton.options([options object]) -
-* skeleton.margin([margin object]) -
-* skeleton.offset([?]) -
-* skeleton.width([chart-width number]) -
-* skeleton.height([chart-height number]) -
-* skeleton.dimension([chart-dimensions array]) -
-* skeleton.autoResize([auto-resize boolean]) -
-* skeleton.autoResizeDetection([auto-resize-method string]) -
-* skeleton.autoResizeToAspectRatio() -
+* [skeleton.data](Skeleton#data) - get/set the data.
+* [skeleton.options](Skeleton#options) - get/set the options.
+* [skeleton.margin](Skeleton#margin) - get/set the margin.
+* [skeleton.offset](Skeleton#offset) - get/set the offset.
+* [skeleton.width](Skeleton#width) - get/set the width.
+* [skeleton.height](Skeleton#height) - get/set the height.
+* [skeleton.dimension](Skeleton#dimension) - get/set both width and height at the same time.
+* [skeleton.autoResize](Skeleton#autoResize) - get/set auto-resizing.
+* [skeleton.autoResizeDetection](Skeleton#autoResizeDetection) - get/set auto-resize detection mode.
+* [skeleton.autoResizeToAspectRatio](Skeleton#autoResizeToAspectRatio) - get/set aspect ratio for auto-resizing.
 
 #### Other functions
 
-* skeleton.hasData - simple check if skeleton has data
-* skeleton.hasNonZeroArea - check skeleton dimension if the total area is more than zero
-* skeleton.mixin - add new functions to the skeleton object
-* skeleton.resizeToFitContainer: resize the ```<svg>``` to fit its container
-* skeleton.resizeToAspectRatio: resize the ```<svg>``` to meet specified aspect ratio
+* [skeleton.on](Skeleton#on) - add an event listener to an event from this skeleton.
+* [skeleton.hasData](Skeleton#hasData) - return true if skeleton has data.
+* [skeleton.hasNonZeroArea](Skeleton#hasNonZeroArea) - return true if the inner area (*inner width x inner height*) is more than zero.
+* [skeleton.mixin](Skeleton#mixin) - add new functions to the skeleton object.
+* [skeleton.resizeToFitContainer](Skeleton#resizeToFitContainer): resize to fit the skeleton's container.
+* [skeleton.resizeToAspectRatio](Skeleton#resizeToAspectRatio): resize to specified aspect ratio.
+
+#### Events
+
+* [data](Skeleton#event_data) - dispatched whenever the data are set.
+* [options](Skeleton#event_options) - dispatched whenever the options are set.
+* [resize](Skeleton#event_resize) - dispatched whenever the dimension of the skeleton is changed.
 
 ## d3Kit.LayerOrganizer
 

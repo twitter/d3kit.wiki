@@ -6,39 +6,40 @@ Creating a skeleton does all the basic groundwork for you before creating any ch
 
 * Creates ```<svg>``` in side the ```element```
 * Creates ```<g>``` within the ```<svg>``` using d3's [margin convention](http://bl.ocks.org/mbostock/3019563). This ```<g>``` is called the root ```<g>``` and can be accessed via skeleton.getRootG() function.
-* Creates an event dispatcher using d3.dispatch for this skeleton.
-* Provide function for setting the dimension, margin, etc.
-* When auto-resize is enabled, will dispatch *resize* event when the container size changes.
+* Creates an event dispatcher using d3.dispatch for this skeleton with default events: *data*, *resize* and *options*.
+* Creates [d3Kit.LayerOrganizer](LayerOrganizer) for the root ```<g>```
+* Provides function for setting the dimension, margin, etc.
+* When auto-resizing is enabled, will dispatch *resize* event when the container size changes.
 
 ### Getter functions
 
 <a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.**getCustomEventNames**()
 
-Returns the names of custom events that this skeleton can dispatch. The list of custom event names is passed to the skeleton constructor when you created the skeleton.
+Return the names of custom events that this skeleton can dispatch. The list of custom event names is passed to the skeleton constructor when you created the skeleton.
 
 <a name="getDispatcher" href="Skeleton#getDispatcher">#</a> skeleton.**getDispatcher**()
 
-Returns the skeleton's event dispatcher. This dispatcher is d3.dispatch.
+Return the skeleton's event dispatcher. This dispatcher is d3.dispatch.
 
 <a name="getInnerWidth" href="Skeleton#getInnerWidth">#</a> skeleton.**getInnerWidth**()
 
-Returns the width of the skeleton, less the left and right margin values.
+Return the width of the skeleton, less the left and right margin values.
 
 <a name="getInnerHeight" href="Skeleton#getInnerHeight">#</a> skeleton.**getInnerHeight**()
 
-Returns the height of the skeleton, less the top and bottom margin values.
+Return the height of the skeleton, less the top and bottom margin values.
 
 <a name="getLayerOrganizer" href="Skeleton#getLayerOrganizer">#</a> skeleton.**getLayerOrganizer**()
 
-Returns the skeleton's internal layer organizer, which is a [d3Kit.LayerOrganizer](LayerOrganizer) that wraps the root ```<g>```.
+Return the skeleton's internal layer organizer, which is a [d3Kit.LayerOrganizer](LayerOrganizer) that wraps the root ```<g>```.
 
 <a name="getRootG" href="Skeleton#getRootG">#</a> skeleton.**getRootG**()
 
-Returns a d3 selection that is the root ```<g>``` element, to which you will append the rest of the elements for your chart.
+Return a d3 selection that is the root ```<g>``` element, to which you will append the rest of the elements for your chart.
 
 <a name="getSvg" href="Skeleton#getSvg">#</a> skeleton.**getSvg**()
 
-Returns a d3 selection that is the skeleton's ```<svg>``` element.
+Return a d3 selection that is the skeleton's ```<svg>``` element.
 
 ### Getter/Setter functions
 
@@ -141,15 +142,15 @@ skeleton.autoResize(true)
 
 <a name="on" href="Skeleton#on">#</a> skeleton.**on**(*eventName*, *listener*)
 
-Listen to events from this skeleton. Similar to [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch_on).
+Add an event listener to an event from this skeleton. Similar to [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch_on).
 
 <a name="hasData" href="Skeleton#hasData">#</a> skeleton.**hasData**()
 
-Returns true if ```chart.data()``` is not null and not undefined.
+Return true if ```chart.data()``` is not null and not undefined.
 
 <a name="hasNonZeroArea" href="Skeleton#hasNonZeroArea">#</a> skeleton.**hasNonZeroArea**()
 
-Returns true if ```inner width * inner height > 0```
+Return true if ```inner width * inner height > 0```
 
 <a name="mixin" href="Skeleton#mixin">#</a> skeleton.**mixin**(functions:Object)
 
@@ -194,6 +195,6 @@ Calling this function will make the skeleton dispatch event *resize*. If you do 
 
 By default, the skeleton can dispatch these events out-of-the-box.
 
-* **data** - dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data. 
+* **data** - dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data.
 * **resize** - dispatched whenever the dimension of the skeleton is changed. This could be due to changes in *width*, *height*, *margin* or *offset*.
-* **options** - dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object. 
+* **options** - dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object.
