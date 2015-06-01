@@ -169,6 +169,8 @@ This event is fired with asynchronous activity in [enter](Chartlet#enter) has co
 
 <a name="updateDone" href="Chartlet#updateDone">#</a> chartlet.**updateDone**
 
+This event is fired with asynchronous activity in [update](Chartlet#update) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
+
 <a name="exitDone" href="Chartlet#exitDone">#</a> chartlet.**exitDone**
 
-
+This event is fired with asynchronous activity in [exit](Chartlet#exit) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
