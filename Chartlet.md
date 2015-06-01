@@ -93,7 +93,7 @@ nodes
   .call(circles.update);
 ```
 
-### Getter functions:
+### Getter Functions 
 
 <a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
 
@@ -103,7 +103,7 @@ Returns the chartlets's internal event dispatcher.  This dispatcher is an instan
 
 Returns the list of custom events which a given chartlet might dispatch.
 
-<a name="getPropertyValue" href="Chartlet#getPropertyValue">#</a> chartlet.**getPropertyValue(name, datum, datum_index)**
+<a name="getPropertyValue" href="Chartlet#getPropertyValue">#</a> chartlet.**getPropertyValue(***name, datum, datum_index***)**
 
 Returns the value of a named property. Because this is called from inside the chartlet code, the datum and datum_index are passed in as parameters as they may be need to compute the property value.  This is the same as calling:
 
@@ -119,17 +119,17 @@ Returns a function, which when called with a datum and datum_index, will return 
 
 These functions are called typically using d3's [selection.call()](https://github.com/mbostock/d3/wiki/Selections#call) function to cause the chartlet code to execute.
 
-<a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(selection)**
+<a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(***selection***)***
 
-This performs actions which the charlet will need to handle new data elements.
+This call performs the actions which will cause the chartlet to add new elements.
 
-<a name="update" href="Chartlet#update">#</a> chartlet.**update(selection)**
+<a name="update" href="Chartlet#update">#</a> chartlet.***update(***selection***)***
 
-This performs actions which the charlet will need to handle updated data elements.
+This call performs the actions which will cause the chartlet to update existing elements.
 
-<a name="exit" href="Chartlet#exit">#</a> chartlet.**exit(selection)**
+<a name="exit" href="Chartlet#exit">#</a> chartlet.***exit(***selection***)***
 
-This performs actions which the charlet will need to handle removed data elements.
+This call performs the actions which will cause the chartlet to remove elements.
 
 ### Inheritance Functions
 
