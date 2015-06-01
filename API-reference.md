@@ -42,9 +42,13 @@ If a value is passed these functions set the specified interval variable, otherw
 * [options](Skeleton#event_options) - dispatched whenever the options are set.
 * [resize](Skeleton#event_resize) - dispatched whenever the dimension of the skeleton is changed.
 
+## d3Kit.Chartlet
+
+> Under construction
+
 ## d3Kit.LayerOrganizer
 
-* [new d3Kit.LayerOrganizer](LayerOrganizer#constructor) - construct a layer organizer for the specified container
-* [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container
-* [layers.get](LayerOrganizer#get) - get a layer by name
-* [layers.has](LayerOrganizer#has) - check if there is a layer with specified name
+* [new d3Kit.LayerOrganizer](LayerOrganizer#constructor) - construct a layer organizer for the specified container.
+* [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container.
+* [layers.get](LayerOrganizer#get) - get a layer by name.
+* [layers.has](LayerOrganizer#has) - check if there is a layer with specified name.
