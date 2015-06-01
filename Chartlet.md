@@ -95,11 +95,11 @@ nodes
 
 ### Getter functions:
 
-<a name="getDispatcher" href="Chartle#getDispatcher">#</a> chartlet.**getDispatcher()**
+<a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
 
 Returns the chartlets's internal event dispatcher.  This dispatcher is d3.dispatch.
 
-<a name="getCustomEvents" href="Chartle#getCustomEvents">#</a> chartlet.**getCustomEvents()**
+<a name="getCustomEvents" href="Chartlet#getCustomEvents">#</a> chartlet.**getCustomEvents()**
 
 Returns the list of custom events which a given chartlet might dispatch.
 
