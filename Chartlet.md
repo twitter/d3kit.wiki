@@ -133,9 +133,11 @@ This call performs the actions which will cause the chartlet to remove elements 
 
 ### Inheritance Functions
 
-When a chartlet is composed of other chartlet, the children chartlets may need to inherit properties from thier parent.  These functions make that easier.
+Chartlets can be composed of other chartlets.  These functions map properties and events between parent and children chartlets.
 
-<a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.**inheritPropertyFrom()**
+<a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.***inheritPropertyFrom()***
+
+
 
 <a name="inheritPropertiesFrom" href="Chartlet#inheritPropertiesFrom">#</a> chartlet.**inheritPropertiesFrom()**
 
