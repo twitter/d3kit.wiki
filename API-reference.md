@@ -4,12 +4,12 @@
 
 #### Getter functions
 
-* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events passed to the skeleton constructor.
+* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events from this skeleton.
 * [skeleton.getDispatcher](Skeleton#getDispatcher) - returns the skeleton's internal event dispatcher.
-* [skeleton.getInnerWidth](Skeleton#getInnerWidth) - returns the width of the skeleton, less the left and right margin values.
-* [skeleton.getInnerHeight](Skeleton#getInnerHeight) - returns the height of the skeleton, less the top and bottom margin values.
-* [skeleton.getLayerOrganizer](Skeleton#getLayerOrganizer) - returns the skeleton internal layer organizer.
-* [skeleton.getRootG](Skeleton#getRootG) - returns the root ```<g>``` element, to which you will append the rest of the elements for your chart.
+* [skeleton.getInnerWidth](Skeleton#getInnerWidth) - returns the width of the skeleton without margin.
+* [skeleton.getInnerHeight](Skeleton#getInnerHeight) - returns the height of the skeleton without margin.
+* [skeleton.getLayerOrganizer](Skeleton#getLayerOrganizer) - returns the skeleton's LayerOrganizer.
+* [skeleton.getRootG](Skeleton#getRootG) - returns the skeleton's root ```<g>``` element.
 * [skeleton.getSvg](Skeleton#getSvg) - returns the skeleton's ```<svg>``` element.
 
 #### Getter/Setter functions
@@ -37,7 +37,7 @@ If a value is passed these functions set the specified interval variable, otherw
 
 ## d3Kit.LayerOrganizer
 
-* new d3Kit.LayerOrganizer() - construct a layer organizer for the specified container
-* layers.create(...) - create layers of ```<g>``` within the container
-* layers.get(name) - get a layer by name
-* layers.has(name) - check if there is a layer with specified name
+* [new d3Kit.LayerOrganizer](LayerOrganizer#constructor) - construct a layer organizer for the specified container
+* [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container
+* [layers.get](LayerOrganizer#get) - get a layer by name
+* [layers.has](LayerOrganizer#has) - check if there is a layer with specified name
