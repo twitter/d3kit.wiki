@@ -150,3 +150,20 @@ This function causes the chartlet to dispatch all it's events to the provided di
 ```javascript
 childChartlet.publishEventsTo(parentChartlet.getDispatcher());
 ```
+
+### Events
+
+Chartlets dispatch a set of stock events to indicate completion of a enter, update, or exit activity.  This allows calling code to take action only after asynchronous activity has completed.  Also the author of the chartlet may add custom events as needed by the specific chartlet.
+
+<a name="on" href="Chartlet#on">#</a> chartlet.**on(**eventName, handlerFunction**)**
+
+This function maps a **handlerFunction*& to the specified **eventName**.  If it 
+
+'enterDone', 'updateDone', 'exitDone'
+
+<a name="enterDone" href="Chartlet#enterDone">#</a> chartlet.**enterDone**
+<a name="updateDone" href="Chartlet#updateDone">#</a> chartlet.**updateDone**
+<a name="exitDone" href="Chartlet#exitDone">#</a> chartlet.**exitDone**
+
+
+
