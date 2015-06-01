@@ -93,7 +93,7 @@ nodes
   .call(circles.update);
 ```
 
-### Getter Functions 
+### Getter Functions
 
 <a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
 
@@ -115,30 +115,38 @@ chartlet.property('foo')(d, i)
 
 Returns a function, which when called with a datum and datum_index, will return the value for the name property.
 
-### Use Functions
+### Enter/Update/Exit Functions
 
-These functions are called typically using d3's [selection.call()](https://github.com/mbostock/d3/wiki/Selections#call) function to cause the chartlet code to execute.
+These functions are typically called using d3's [selection.call()](https://github.com/mbostock/d3/wiki/Selections#call) to cause the chartlet code to execute and update the DOM.
 
-<a name="enter" href="Chartlet#enter">#</a> chartlet.***enter(***selection***)***
+<a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(**selection**)**
 
 This call performs the actions which will cause the chartlet to add new elements to a chart.
 
-<a name="update" href="Chartlet#update">#</a> chartlet.***update(***selection***)***
+<a name="update" href="Chartlet#update">#</a> chartlet.**update(**selection**)**
 
 This call performs the actions which will cause the chartlet to update existing elements in a chart.
 
-<a name="exit" href="Chartlet#exit">#</a> chartlet.***exit(***selection***)***
+<a name="exit" href="Chartlet#exit">#</a> chartlet.**exit(**selection**)**
 
 This call performs the actions which will cause the chartlet to remove elements from a chart.
 
 ### Inheritance Functions
 
-Chartlets can be composed of other chartlets.  These functions map properties and events between parent and children chartlets.
+Chartlets can be composed of (aka contain) other chartlets.  These functions map properties and events between parent and children chartlets.
 
-<a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.***inheritPropertyFrom()***
+<a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.**inheritPropertyFrom(**parent_chartlet, parent_property_name, [child_property_name]**)**
 
+This function maps **parent_property_name** property from the **parent_chartlet** to the calling chartlet. If specified the property will be renamed to **child_property_name**.
 
+<a name="inheritPropertiesFrom" href="Chartlet#inheritPropertiesFrom">#</a> chartlet.**inheritPropertiesFrom(**parent_chartlet, parent_property_names, [child_property_names]**)**
 
-<a name="inheritPropertiesFrom" href="Chartlet#inheritPropertiesFrom">#</a> chartlet.**inheritPropertiesFrom()**
+This function maps a list of **parent_property_names** properties from the **parent_chartlet** to the calling chartlet. If specified the properties will be renamed to **child_property_names**.
 
-<a name="publishEventsTo" href="Chartlet#publishEventsTo">#</a> chartlet.**publishEventsTo()**
+<a name="publishEventsTo" href="Chartlet#publishEventsTo">#</a> chartlet.**publishEventsTo(**dispatcher**)**
+
+This function causes the chartlet to dispatch all it's events to the provided dispatcher. Typically you will passs the dispatcher from a parent chartlet to a child chartlet to pass all it's events up stream.
+
+```javascript
+childChartlet.publishEventsTo(parentChartlet.getDispatcher());
+```
