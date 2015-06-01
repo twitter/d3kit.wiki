@@ -153,7 +153,7 @@ childChartlet.publishEventsTo(parentChartlet.getDispatcher());
 
 ### Events
 
-Chartlets dispatch a set of stock events to indicate completion of asynchronous activity during calls to [enter](Chartlet#enter), [update](Chartlet#update) or [exit](Chartlet#exit).  This allows calling code to chain action only after such asynchronous activity has completed.  Handlers of stock events will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
+Chartlets dispatch a set of stock events to indicate completion of asynchronous activity during calls to [Chartlet.enter](Chartlet#enter), [Chartlet.update](Chartlet#update) or [Chartlet.exit](Chartlet#exit).  This allows calling code to chain action only after such asynchronous activity has completed.  Handlers of stock events will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
 
 Authors may also add custom events as needed for a specific chartlet.  Where possible, the handler of custom events should be passed the **datum** and **datum_index** associated with the element which is the source of the event.
 
@@ -161,16 +161,14 @@ Authors may also add custom events as needed for a specific chartlet.  Where pos
 
 This function maps a **handlerFunction** to the specified **eventName**.
 
-'enterDone', 'updateDone', 'exitDone'
-
 <a name="enterDone" href="Chartlet#enterDone">#</a> chartlet.**enterDone**
 
-This event is fired with asynchronous activity in [enter](Chartlet#enter) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
+This event is fired when asynchronous activity in [Chartlet.enter](Chartlet#enter) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
 
 <a name="updateDone" href="Chartlet#updateDone">#</a> chartlet.**updateDone**
 
-This event is fired with asynchronous activity in [update](Chartlet#update) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
+This event is fired when asynchronous activity in [Chartlet.update](Chartlet#update) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
 
 <a name="exitDone" href="Chartlet#exitDone">#</a> chartlet.**exitDone**
 
-This event is fired with asynchronous activity in [exit](Chartlet#exit) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
+This event is fired when asynchronous activity in [Chartlet.exit](Chartlet#exit) has completed.  The handler of this event will be passed the [d3.selection](https://github.com/mbostock/d3/wiki/Selections) that was being operated on.
