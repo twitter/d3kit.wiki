@@ -95,8 +95,13 @@ nodes
 
 ### Getter functions:
 
-* **getDispatcher()** - Returns the chartlets's internal event dispatcher.
-* **getCustomEvents()** - Returns the list of custom events passed to the chart constructor. {{NOTE: should rename this to getCustomEventNames}}
+<a name="getDispatcher" href="Chartle#getDispatcher">#</a> chartlet.**getDispatcher()**
+
+Returns the chartlets's internal event dispatcher.  This dispatcher is d3.dispatch.
+
+<a name="getCustomEvents" href="Chartle#getCustomEvents">#</a> chartlet.**getCustomEvents()**
+
+Returns the list of custom events which a given chartlet might dispatch.
 
 * **getPropertyValue(<property-name string>, [datum object], [index number])** - Returns the value of a named property.  An option datum and index may be specified.
 * **property(<property-name string>)** - Returns a function, which when called with a datum and index, will return the value for the name property.
