@@ -105,10 +105,10 @@ Returns the list of custom events which a given chartlet might dispatch.
 
 <a name="getPropertyValue" href="Chartlet#getPropertyValue">#</a> chartlet.**getPropertyValue(***name, datum, datum_index***)**
 
-Returns the value of a named property. Because this is called from inside the chartlet code, the datum and datum_index are passed in as parameters as they may be need to compute the property value.  This is the same as calling:
+Returns the value of a named property. This is typically called from inside the chartlet code, and thus the **datum** and **datum_index** are passed in as parameters as they may be needed to compute the property value.  This is the same as calling:
 
 ```javascript
-chartlet.property('foo')(d, i)
+chartlet.property('foo')(datum, datum_index);
 ```
 
 ### Getter/Setter Function
