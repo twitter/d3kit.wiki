@@ -48,7 +48,7 @@ If a value is passed these functions set the specified interval variable, otherw
 
 Get/Set the data for this skeleton. ```data``` can be any value.
 
-Calling ```skeleton.data(value)``` will make the skeleton dispatch event *data*. If you do not want to dispatch the *data* event, you can pass *true* as the second argument (```skeleton.data(value, true)```) to suppress the event.
+Calling ```skeleton.data(value)``` will make the skeleton dispatch event *data*. If you do not wish to dispatch the *data* event, you can pass *true* as the second argument (```skeleton.data(value, true)```) to suppress the event.
 
 <a name="options" href="Skeleton#options">#</a> skeleton.**options**(*[options:Object][, doNotDispatch:Boolean]*)
 
@@ -63,20 +63,55 @@ var DEFAULT_OPTIONS = {
 };
 ```
 
-Calling ```skeleton.options(value)``` will make the skeleton dispatch event *options*. If you do not want to dispatch the *options* event, you can pass *true* as the second argument (```skeleton.options(value, true)```) to suppress the event.
+Calling ```skeleton.options(value)``` will make the skeleton dispatch event *options*. If you do not wish to dispatch the *options* event, you can pass *true* as the second argument (```skeleton.options(value, true)```) to suppress the event.
 
-<a name="margin" href="Skeleton#margin">#</a> skeleton.**margin**(*[margin:Object]*)
+<a name="margin" href="Skeleton#margin">#</a> skeleton.**margin**(*[margin:Object][, doNotDispatch:Boolean]*)
 
 Get/Set the margin for this skeleton. The input margin will merge with current margin and override any field with the same key. The ```margin``` object can have up to four keys: *top*, *bottom*, *left* and *right*.
 
-<a name="offset" href="Skeleton#offset">#</a> skeleton.**offset**(*[offset:Array]*)
+Calling ```skeleton.margin(value)``` will make the skeleton dispatch event *resize*. If you do not wish to dispatch the *resize* event, you can pass *true* as the second argument (```skeleton.margin(value, true)```) to suppress the event.
+
+<a name="offset" href="Skeleton#offset">#</a> skeleton.**offset**(*[offset:Array][, doNotDispatch:Boolean]*)
 
 Get/Set the offset for this skeleton. By default the root ```<g>``` will have half-pixel offset [0.5, 0.5], which is a small trick to provide sharp edges. See the second answer in this [StackOverflow question](http://stackoverflow.com/questions/7589650/drawing-grid-with-jquery-svg-produces-2px-lines-instead-of-1px) for more explanation. However, if this become an issue and you would like to remove the offset, you can override it. ```offset``` is an Array ```[xOffset, yOffset]```
 
-<a name="width" href="Skeleton#width">#</a> skeleton.**offset**(*[value:Number][, doNotDispatch:Boolean]*)
+Calling ```skeleton.offset(value)``` will make the skeleton dispatch event *resize*. If you do not wish to dispatch the *resize* event, you can pass *true* as the second argument (```skeleton.offset(value, true)```) to suppress the event.
 
-* **height([value:Number])** -
-* **dimension([dimension:Array])** -
+<a name="width" href="Skeleton#width">#</a> skeleton.**width**(*[value:Number][, doNotDispatch:Boolean]*)
+
+Get/Set the total width for this skeleton. The innerWidth of the chart will be recomputed using this formula:
+
+```
+innerWidth = skeleton.width() - skeleton.options().margin.left - skeleton.options().margin.right;
+```
+
+Calling ```skeleton.width(value)``` will make the skeleton dispatch event *resize*. If you do not wish to dispatch the *resize* event, you can pass *true* as the second argument (```skeleton.width(value, true)```) to suppress the event.
+
+<a name="height" href="Skeleton#height">#</a> skeleton.**height**(*[value:Number][, doNotDispatch:Boolean]*)
+
+Get/Set the total height for this skeleton. The innerHeight of the chart will be recomputed using this formula:
+
+```
+innerHeight = skeleton.height() - skeleton.options().margin.left - skeleton.options().margin.right;
+```
+
+Calling ```skeleton.height(value)``` will make the skeleton dispatch event *resize*. If you do not wish to dispatch the *resize* event, you can pass *true* as the second argument (```skeleton.height(value, true)```) to suppress the event.
+
+<a name="dimension" href="Skeleton#dimension">#</a> skeleton.**dimension**(*[dimension:Array][, doNotDispatch:Boolean]*)
+
+Syntactic sugar for setting both width and height at the same time. Will dispatch *resize* event only once. If you wish to suppress the *resize* event, pass ```true``` as the second argument. ```dimension``` is an Array ```[width, height]```.
+
+<a name="autoResize" href="Skeleton#autoResize">#</a> skeleton.**autoResize**(*[mode:String/Boolean]*)
+
+Enable/Disable auto-resizing. The ```mode``` argument can be the following:
+
+* ```false``` - Disable auto-resizing
+* ```'width'``` - Auto-resize to full width of the container
+* ```'height'``` - Auto-resize to full height of the container
+* ```'full'```, ```'both'``` or ```'all'``` - Auto-resize to both width and height of the container.
+
+<a name="autoResizeDetection" href="Skeleton#autoResizeDetection">#</a> skeleton.**autoResizeDetection**(*[method:String]*)
+
 * **autoResize([mode:String/Boolean])** -
 * **autoResizeDetection([method:String])** -
 * **autoResizeToAspectRatio([ratio:Number])** -
