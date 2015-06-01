@@ -50,7 +50,7 @@ Get/Set the data for this skeleton. ```data``` can be any value.
 
 <a name="options" href="Skeleton#options">#</a> skeleton.**options**(*[options:Object]*)
 
-Get/Set the options for this skeleton, the input options will merge with current options and override any field with the same key. When the skeleton was created, these are the default options
+Get/Set the options for this skeleton. The input options will merge with current options and override any field with the same key. When the skeleton was created, these are the default options:
 
 ```
 var DEFAULT_OPTIONS = {
@@ -63,9 +63,12 @@ var DEFAULT_OPTIONS = {
 
 <a name="margin" href="Skeleton#margin">#</a> skeleton.**margin**(*[margin:Object]*)
 
-Get/Set the margin for this skeleton, the input margin will merge with current margin and override any field with the same key. The ```margin``` object can have up to four keys *top*, *bottom*, *left* and *right*.
+Get/Set the margin for this skeleton. The input margin will merge with current margin and override any field with the same key. The ```margin``` object can have up to four keys: *top*, *bottom*, *left* and *right*.
 
-* **offset([offset:Array])** -
+<a name="offset" href="Skeleton#offset">#</a> skeleton.**offset**(*[offset:Array]*)
+
+Get/Set the offset for this skeleton. By default the root ```<g>``` will have half-pixel offset [0.5, 0.5], which is a small trick to provide sharp edges. See the second answer in this [StackOverflow question](http://stackoverflow.com/questions/7589650/drawing-grid-with-jquery-svg-produces-2px-lines-instead-of-1px) for more explanation. However, if this become an issue and you would like to remove the offset, you can override it. ```offset``` is an Array ```[xOffset, yOffset]```
+
 * **width([value:Number])** -
 * **height([value:Number])** -
 * **dimension([dimension:Array])** -
