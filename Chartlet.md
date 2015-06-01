@@ -103,13 +103,30 @@ Returns the chartlets's internal event dispatcher.  This dispatcher is d3.dispat
 
 Returns the list of custom events which a given chartlet might dispatch.
 
-* **getPropertyValue(<property-name string>, [datum object], [index number])** - Returns the value of a named property.  An option datum and index may be specified.
-* **property(<property-name string>)** - Returns a function, which when called with a datum and index, will return the value for the name property.
+<a name="getPropertyValue" href="Chartlet#getPropertyValue">#</a> chartlet.**getPropertyValue(name, datum, datum_index)**
 
-* **inheritPropertyFrom()** - Returns
-* **inheritPropertiesFrom()** - Returns
-* **publishEventsTo()** - Returns
+Returns the value of a named property. Because this is called from inside the chartlet code, the datum and datum_index are passed in as parameters as they may be need to compute the property value.  This is the same as calling:
 
-* **enter()** - Returns
-* **update()** - Returns
-* **exit()** - Returns
+```javascript chartlet.property('foo')(d, i)```
+
+<a name="property" href="Chartlet#property">#</a> chartlet.**property(name)**
+
+Returns a function, which when called with a datum and datum_index, will return the value for the name property.
+
+### Use Functions
+
+These functions are called typically using d3's [selection.call()](https://github.com/mbostock/d3/wiki/Selections#call) function to cause the chartlet code to execute.
+
+<a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(selection)**
+
+<a name="update" href="Chartlet#update">#</a> chartlet.**update(selection)**
+
+<a name="exit" href="Chartlet#exit">#</a> chartlet.**enter(selection)**
+
+### Inheritance Functions
+
+When a chartlet is composed of other chartlet, the children chartlets may need to inherit properties from thier parent.  These functions make that easier.
+
+<a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.**inheritPropertyFrom()**
+<a name="inheritPropertiesFrom" href="Chartlet#inheritPropertiesFrom">#</a> chartlet.**inheritPropertiesFrom()**
+<a name="publishEventsTo" href="Chartlet#publishEventsTo">#</a> chartlet.**publishEventsTo()**
