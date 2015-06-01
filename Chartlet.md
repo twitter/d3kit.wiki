@@ -97,7 +97,7 @@ nodes
 
 <a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
 
-Returns the chartlets's internal event dispatcher.  This dispatcher is d3.dispatch.
+Returns the chartlets's internal event dispatcher.  This dispatcher is an instance of d3.dispatch.
 
 <a name="getCustomEvents" href="Chartlet#getCustomEvents">#</a> chartlet.**getCustomEvents()**
 
@@ -119,14 +119,22 @@ These functions are called typically using d3's [selection.call()](https://githu
 
 <a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(selection)**
 
+This performs actions which the charlet will need to handle new data elements.
+
 <a name="update" href="Chartlet#update">#</a> chartlet.**update(selection)**
 
-<a name="exit" href="Chartlet#exit">#</a> chartlet.**enter(selection)**
+This performs actions which the charlet will need to handle updated data elements.
+
+<a name="exit" href="Chartlet#exit">#</a> chartlet.**exit(selection)**
+
+This performs actions which the charlet will need to handle removed data elements.
 
 ### Inheritance Functions
 
 When a chartlet is composed of other chartlet, the children chartlets may need to inherit properties from thier parent.  These functions make that easier.
 
 <a name="inheritPropertyFrom" href="Chartlet#inheritPropertyFrom">#</a> chartlet.**inheritPropertyFrom()**
+
 <a name="inheritPropertiesFrom" href="Chartlet#inheritPropertiesFrom">#</a> chartlet.**inheritPropertiesFrom()**
+
 <a name="publishEventsTo" href="Chartlet#publishEventsTo">#</a> chartlet.**publishEventsTo()**
