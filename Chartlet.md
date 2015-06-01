@@ -5,9 +5,9 @@
 Chartlets provide a way to break large, often entangled, chart code into smaller, reusable components.  Chartlets can be constructed from other chartlets, or even recursively call themselves - see the Sierpinski example. Chartlets feature:
 
 * d3 enter/update/exit semantics
-* named properties, who's values can be specified in the calling context in a d3 like style
+* named properties, who's values can be specified in the calling context
 * custom events, which can be handled in the calling context
-* support for transitions
+* support for transitions and other asynchronous action
 * ability to inherit properties from parent chartlets.
 
 ### How chartlets typically work
