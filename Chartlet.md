@@ -98,7 +98,7 @@ nodes
 <a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet(**enterFunction, updateFuncton, exitFunction [, *customEventNames*]**)**
 
 This creates a new chartlet with the specified **[enterFunction](Chartlet#enter)**,
-**[updateFunction](Chartlet#update)** and **[exitFunction](Chartlet#exit)**.  An optional list **customEventNames** may be passed to configure the chartlet dispatch with those events.
+**[updateFunction](Chartlet#update)** and **[exitFunction](Chartlet#exit)**.  An optional list of **customEventNames** may be passed which are used to configure the chartlet's dispatcher.
 
 ### Getter Functions
 
