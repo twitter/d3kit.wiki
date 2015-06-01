@@ -4,13 +4,13 @@
 
 #### Getter functions
 
-* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events passed to the chart constructor.
-* skeleton.getDispatcher() - returns the chart's internal event dispatcher.
-* skeleton.getInnerWidth() - returns the width of the chart, less the left and right margin values.
-* skeleton.getInnerHeight() - returns the height of the chart, less the top and bottom margin values.
-* skeleton.getLayerOrganizer() - returns the charts internal layer organizer.
-* skeleton.getRootG() - returns the root ```<g>``` element, to which you will append the rest of the chart elements.
-* skeleton.getSvg() - returns the charts ```<svg>``` element.
+* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events passed to the skeleton constructor.
+* [skeleton.getDispatcher](Skeleton#getDispatcher) - returns the skeleton's internal event dispatcher.
+* [skeleton.getInnerWidth](Skeleton#getInnerWidth) - returns the width of the skeleton, less the left and right margin values.
+* [skeleton.getInnerHeight](Skeleton#getInnerHeight) - returns the height of the skeleton, less the top and bottom margin values.
+* [skeleton.getLayerOrganizer](Skeleton#getLayerOrganizer) - returns the skeleton internal layer organizer.
+* [skeleton.getRootG](Skeleton#getRootG) - returns the root ```<g>``` element, to which you will append the rest of the elements for your chart.
+* [skeleton.getSvg](Skeleton#getSvg) - returns the skeleton's ```<svg>``` element.
 
 #### Getter/Setter functions
 

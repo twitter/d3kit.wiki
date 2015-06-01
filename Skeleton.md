@@ -14,30 +14,46 @@ Creating a skeleton does all the basic groundwork for you before creating any ch
 
 <a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.**getCustomEventNames**()
 
-Returns the list of custom events passed to the chart constructor.
+Returns the list of custom events passed to the skeleton constructor.
 
-* **getCustomEventNames()** - Returns the list of custom events passed to the chart constructor.
-* **getDispatcher()** - returns the chart's internal event dispatcher.
-* **getInnerWidth()** - returns the width of the chart, less the left and right margin values.
-* **getInnerHeight()** - returns the height of the chart, less the top and bottom margin values.
-* **getLayerOrganizer()** - returns the charts internal layer organizer.
-* **getRootG()** - returns a d3 selection that is the root <g> element, to which you will append the rest of the chart elements.
-* **getSvg()** - returns a d3 selection that is the charts <svg> element.
+<a name="getDispatcher" href="Skeleton#getDispatcher">#</a> skeleton.**getDispatcher**()
+
+Returns the skeleton's event dispatcher. This dispatcher is d3.dispatch.
+
+<a name="getInnerWidth" href="Skeleton#getInnerWidth">#</a> skeleton.**getInnerWidth**()
+
+Returns the width of the skeleton, less the left and right margin values.
+
+<a name="getInnerHeight" href="Skeleton#getInnerHeight">#</a> skeleton.**getInnerHeight**()
+
+Returns the height of the skeleton, less the top and bottom margin values.
+
+<a name="getLayerOrganizer" href="Skeleton#getLayerOrganizer">#</a> skeleton.**getLayerOrganizer**()
+
+Returns the skeleton's internal layer organizer, which is a [d3Kit.LayerOrganizer](LayerOrganizer) that wraps the root ```<g>```.
+
+<a name="getRootG" href="Skeleton#getRootG">#</a> skeleton.**getRootG**()
+
+Returns a d3 selection that is the root ```<g>``` element, to which you will append the rest of the elements for your chart.
+
+<a name="getSvg" href="Skeleton#getSvg">#</a> skeleton.**getSvg**()
+
+Returns a d3 selection that is the skeleton's ```<svg>``` element.
 
 ### Getter/Setter functions
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
-* **data([data array])** -
-* **options([options object])** -
-* **margin([margin object])** -
-* **offset([?])** -
-* **width([chart-width number])** -
-* **height([chart-height number])** -
-* **dimension([chart-dimensions array])** -
-* **autoResize([auto-resize boolean])** -
-* **autoResizeDetection([auto-resize-method string])** -
-* **autoResizeToAspectRatio()** -
+* **data([data:Any])** -
+* **options([options:Object])** -
+* **margin([margin:Object])** -
+* **offset([offset:Array])** -
+* **width([value:Number])** -
+* **height([value:Number])** -
+* **dimension([dimension:Array])** -
+* **autoResize([mode:String/Boolean])** -
+* **autoResizeDetection([method:String])** -
+* **autoResizeToAspectRatio([ratio:Number])** -
 
 ### Other functions
 
