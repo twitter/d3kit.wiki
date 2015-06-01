@@ -12,32 +12,34 @@ Chartlets provide a way to break large, often entangled, chart code into smaller
 
 ### How chartlets typically work
 
-Typically a chart, which is going to use a chartlet, uses the d3 enter/update/exit system to create and position a number of ```<g>``` elements.  The chartlet is called on the selection of those ```<g>```s, and adds addition DOM elements to them.
+Typically a chart, which is going to use a chartlet, uses the d3 enter/update/exit system to create and position a number of ```<g>``` elements in the normal way.  The chartlet is called on the selection of those ```<g>```s, and adds addition DOM elements to them.
 
 ### Creating a charlet:
 
-Here is an example of a simple charlet which creates a ```<circle>``` element.  Internally it implements ```enter()```, ```update()```, and ```exit()``` functions, which are passed into the chartlet constructor.  Each of those functions is passed a selection to operate on and a ```done()``` callback function to call when the any asynchronous activity has finished.  Internally the done method is debounced so it may be called multiple times as shown.
+Here is an example of a simple charlet which creates a ```<circle>``` element.  Internally it implements ```enter()```, ```update()```, and ```exit()``` functions, which are passed into the chartlet constructor.  Each of those functions is passed a selection to operate on and a ```done()``` callback function to call when any asynchronous activity has finished.  Internally the done method is debounced so it may be called multiple times as shown.  If you call ```done()``` directly, pass the ```selection``` into it as the first parameter.
 
-Note that the circle's initial radius is 0 and then transitions to the radius specified in the 'radius' property. 
 
 ```javascript
 function CircleChartlet() {
 
   var events = ['circleClicked'];
 
-  var charlet = d3Kit.Chartlet(enter, update, exit, events);
+  var chartlet = d3Kit.Chartlet(enter, update, exit, events);
 
   function enter(selection, done) {
     selection
       .append('circle')
       .attr('r', 0)
-      .on('click', chartlet.getDispatcher().circleClicked)
-      .each('end', done);
+      .attr('fill', 'white')
+      .on('click', chartlet.getDispatcher().circleClicked);
+
+    done(selection);
   }
 
   function update(selection, done) {
     selection.select('circle')
       .transition()
+      .attr('fill', chartlet.property('color'))
       .attr('r', chartlet.property('radius'))
       .each('end', done);
   }
@@ -50,12 +52,32 @@ function CircleChartlet() {
       .each('end', done);
   }
 
-  return charlet;
+  return chartlet;
 };
 ```
 
-
 ### Using a charlet:
+
+Here
+
+```
+
+var radiusScale = d3.scale.linear().range([0, 50]);
+
+var circles = new CircleChartlet()
+    .property('radius', function(d, i) {return radiusScale(d.size);});
+
+var data = [
+  {size: 10},
+  {size: 25},
+  {size: 200},
+  {size: 1000}
+ ];
+
+radiusScale.domain(d3.extent(data, function(d) {return d.size;}));
+
+
+
 
 ### Getter functions:
 
