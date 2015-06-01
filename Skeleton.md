@@ -105,8 +105,8 @@ Syntactic sugar for setting both width and height at the same time. Will dispatc
 
 Enable/Disable auto-resizing. The ```mode``` argument can be the following:
 
-* ```false``` - Disable auto-resizing
-* ```'width'``` - Auto-resize to full width of the container
+* `false` - Disable auto-resizing
+* `true` or ```'width'``` - Auto-resize to full width of the container
 * ```'height'``` - Auto-resize to full height of the container
 * ```'full'```, ```'both'``` or ```'all'``` - Auto-resize to both width and height of the container.
 
