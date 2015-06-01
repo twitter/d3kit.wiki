@@ -54,3 +54,7 @@ If a value is passed these functions set the specified value to the variable, ot
 * [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container.
 * [layers.get](LayerOrganizer#get) - get a layer by name.
 * [layers.has](LayerOrganizer#has) - check if there is a layer with specified name.
+
+## d3Kit.factory
+
+* [d3Kit.factory.createChart](Factory#createChart) - create a reusable chart and return a constructor function.

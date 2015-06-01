@@ -28,3 +28,9 @@ The chartlets are components which can be used across different charts.  You can
 A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily in one command.
 
 [read more...](LayerOrganizer)
+
+### [d3Kit.factory](Factory)
+
+Help you create a reusable chart easily based on [d3Kit.Skeleton](Skeleton).
+
+[read more...](Factory)
