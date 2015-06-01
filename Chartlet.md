@@ -111,6 +111,20 @@ Returns the value of a named property. This is typically called from inside the 
 chartlet.property('foo')(datum, datum_index);
 ```
 
+## Constructor
+
+<a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet**(**enter_function, update_functon, exit_function [, *customEvents*]**)
+
+* *CSS Selector* - A skeleton will be created within the first element that matches this CSS selector. Example usage: ```new d3Kit.Skeleton('#chart')```
+* *DOM element* - A skeleton will be created within this element. Usually a ```<div>``` is passed as an argument. Example usage: ```new d3Kit.Skeleton(document.getElementById('chart))```
+
+```options``` will override default options similar to calling ```skeleton.options(options)``` later.
+
+```customEvents``` will define the type of events that this skeleton can dispatch in addition to the default events.
+
+By calling ```new d3Kit.Skeleton(...)```, the following tasks are performed:
+
+
 ### Getter/Setter Function
 
 <a name="property" href="Chartlet#property">#</a> chartlet.**property(**name, [function_or_value]**)**
