@@ -2,7 +2,7 @@
 
 ## d3Kit.Skeleton
 
-Creating a skeleton does all the basic groundwork for you before creating any chart. 
+Creating a skeleton does all the basic groundwork for you before creating any chart.
 
 <a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector*)
 
@@ -52,7 +52,7 @@ Return a d3 selection that is the skeleton's ```<svg>``` element.
 
 ### Getter/Setter functions
 
-If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
+If a value is passed these functions set the specified value to the variable, otherwise these functions return the current value for that variable.
 
 <a name="data" href="Skeleton#data">#</a> skeleton.**data**([*data:Any*[*, doNotDispatch:Boolean*]])
 
@@ -206,7 +206,7 @@ By default, the skeleton can dispatch these events out-of-the-box.
 
 <a name="event_data" href="Skeleton#event_data">#</a> event: **data**
 
-dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data. 
+dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data.
 
 ```
 skeleton.on('data', function(data){ ... })
@@ -214,7 +214,7 @@ skeleton.on('data', function(data){ ... })
 
 <a name="event_options" href="Skeleton#event_options">#</a> event: **options**
 
-dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object. 
+dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object.
 
 ```
 skeleton.on('options', function(options){ ... })
@@ -222,7 +222,7 @@ skeleton.on('options', function(options){ ... })
 
 <a name="event_resize" href="Skeleton#event_resize">#</a> event: **resize**
 
-dispatched whenever the dimension of the skeleton is changed. This could be due to changes in *width*, *height*, *margin* or *offset*. 
+dispatched whenever the dimension of the skeleton is changed. This could be due to changes in *width*, *height*, *margin* or *offset*.
 
 ```
 skeleton.on('resize', function(info){ ... })
