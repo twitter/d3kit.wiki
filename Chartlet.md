@@ -16,10 +16,11 @@ Typically a chart, which is going to use a chartlet, uses the d3 enter/update/ex
 
 ### Creating a charlet:
 
-Here is an example of a simple charlet which creates an svg circle.  Internally it implements '''enter()''', '''update()''', and '''exit()''' functions, which are passed into the chartlet constructor.  Each of those functions is passed a selection to operate on and a '''done()''' callback function to call when the any asychronouse activity has finished.  Internally the done method is debounced so it may be called multiple times as shown.
+Here is an example of a simple charlet which creates an svg circle.  Internally it implements ```enter()```, ```update()```, and ```exit()``` functions, which are passed into the chartlet constructor.  Each of those functions is passed a selection to operate on and a ```done()``` callback function to call when the any asychronouse activity has finished.  Internally the done method is debounced so it may be called multiple times as shown.
 
 Note that the circle's initial radius is 0 and then transitions to the radius specified in the 'radius' property. 
 
+```javascript
 function CircleChartlet() {
 
   var events = ['circleClicked'];
@@ -51,7 +52,7 @@ function CircleChartlet() {
 
   return charlet;
 };
-
+```
 
 
 ### Using a charlet:
