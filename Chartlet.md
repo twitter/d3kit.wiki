@@ -113,9 +113,9 @@ chartlet.property('foo')(d, i)
 
 ### Getter/Setter Function
 
-<a name="property" href="Chartlet#property">#</a> chartlet.**property(name, [function_or_value])**
+<a name="property" href="Chartlet#property">#</a> chartlet.**property(**name, [function_or_value]**)**
 
-Either gets or sets the function which returns the value for a given chartlet named property.  If **function_or_value** is specified, then that property will be set to that function or value.  If a naked value is passed, it will be wrapped in a function.  In either case the original chartlet will be returned so that calls may be chained.
+Either gets or sets the function which returns the value for a given chartlet named property.  If **function_or_value** is specified, then that property will be set to that function or value.  If a naked value is passed, it will be wrapped in a function.  In either case the original chartlet will be returned so that calls to **Chartlet.property** may be chained.
 
 If **function_or_value** is omitted, then the a function will be returned, which  when called with a datum and datum_index, will return the value for the name property.
 
