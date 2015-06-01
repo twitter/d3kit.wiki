@@ -99,31 +99,73 @@ Calling ```skeleton.height(value)``` will make the skeleton dispatch event *resi
 
 <a name="dimension" href="Skeleton#dimension">#</a> skeleton.**dimension**(*[dimension:Array][, doNotDispatch:Boolean]*)
 
-Syntactic sugar for setting both width and height at the same time. Will dispatch *resize* event only once. If you wish to suppress the *resize* event, pass ```true``` as the second argument. ```dimension``` is an Array ```[width, height]```.
+Syntactic sugar for getting/setting both width and height at the same time. Will dispatch *resize* event only once. If you wish to suppress the *resize* event, pass ```true``` as the second argument. ```dimension``` is an Array ```[width, height]```.
 
 <a name="autoResize" href="Skeleton#autoResize">#</a> skeleton.**autoResize**(*[mode:String/Boolean]*)
 
 Enable/Disable auto-resizing. The ```mode``` argument can be the following:
 
-* `false` - Disable auto-resizing
-* `true` or ```'width'``` - Auto-resize to full width of the container
+* ```false``` - Disable auto-resizing
+* ```true``` or ```'width'``` - Auto-resize to full width of the container
 * ```'height'``` - Auto-resize to full height of the container
-* ```'full'```, ```'both'``` or ```'all'``` - Auto-resize to both width and height of the container.
+* ```'full'```, ```'both'``` or ```'all'``` - Auto-resize to full width and height of the container.
+
+The auto-resizing is *DISABLED* by default.
 
 <a name="autoResizeDetection" href="Skeleton#autoResizeDetection">#</a> skeleton.**autoResizeDetection**(*[method:String]*)
 
-* **autoResize([mode:String/Boolean])** -
-* **autoResizeDetection([method:String])** -
-* **autoResizeToAspectRatio([ratio:Number])** -
+Get/Set how to detect the size change.
+
+* ```'window'``` - Listen to *window.resize* event.
+* ```'dom'``` - Listen to container's *resize* event. Only works if the container can dispatch *resize* event, either by [polling](http://hackersome.com/p/ramitos/resize) or other mechanisms.
+
+The default method is ```'window'```.
+
+<a name="autoResizeToAspectRatio" href="Skeleton#autoResizeToAspectRatio">#</a> skeleton.**autoResizeToAspectRatio**(*[ratio:Number/Boolean]*)
+
+When the element is auto-resized, will maintain the *width/height* ratio. (For this to work, you must enable auto-resizing using ```skeleton.autoResize(...)``` first.)
+
+* ```false``` or ```0``` - Disable auto-resizing to aspect ratio. (Does not disable overall auto-resizing, though.)
+* *Number* - Will resize the skeleton to keep this aspect ratio within the bounding box of the container. It will not expand the size of the skeleton beyond the container.
+
+The default ratio is ```false``` (DISABLED).
+
+For example, to make your skeleton always a square:
+
+```
+skeleton.autoResize(true)
+  .autoResizeToAspectRatio(1);
+```
 
 ### Other functions
 
-on
-hasData
-hasNonZeroArea
-mixin
-resizeToFitContainer
-resizeToAspectRatio
+<a name="on" href="Skeleton#on">#</a> skeleton.**on**(*eventName*, *listener*)
+
+Listen to events from this skeleton. Similar to [d3.dispatch.on](https://github.com/mbostock/d3/wiki/Internals#dispatch_on).
+
+<a name="hasData" href="Skeleton#hasData">#</a> skeleton.**hasData**()
+
+Returns true if ```chart.data()``` is not null and not undefined.
+
+<a name="hasNonZeroArea" href="Skeleton#hasNonZeroArea">#</a> skeleton.**hasNonZeroArea**()
+
+Returns true if ```inner width * inner height > 0```
+
+<a name="mixin" href="Skeleton#mixin">#</a> skeleton.**mixin**(functions:Object)
+
+> Write something
+
+<a name="resizeToFitContainer" href="Skeleton#resizeToFitContainer">#</a> skeleton.**resizeToFitContainer**(*mode*[*, doNotDispatch:Boolean*])
+
+Resize the skeleton to fit its container. This is a one time resizing, not auto-resizing. Use [skeleton.autoResizeToFitContainer](Skeleton#autoResizeToFitContainer) instead for auto-resizing. The argument ```mode``` can be
+
+* ```true``` or ```'width'``` - Resize to full width of the container
+* ```'height'``` - Resize to full height of the container
+* ```'full'```, ```'both'``` or ```'all'``` - Resize to full width and height of the container.
+
+<a name="resizeToFitContainer" href="Skeleton#resizeToFitContainer">#</a> skeleton.**resizeToFitContainer**(*mode[, doNotDispatch:Boolean]*)
+
+> Write something
 
 ### Events
 
