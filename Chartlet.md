@@ -111,9 +111,13 @@ Returns the value of a named property. Because this is called from inside the ch
 chartlet.property('foo')(d, i)
 ```
 
-<a name="property" href="Chartlet#property">#</a> chartlet.**property(name)**
+### Getter/Setter Function
 
-Returns a function, which when called with a datum and datum_index, will return the value for the name property.
+<a name="property" href="Chartlet#property">#</a> chartlet.**property(name, [function_or_value])**
+
+Either gets or sets the function which returns the value for a given chartlet named property.  If **function_or_value** is specified, then that property will be set to that function or value.  If a naked value is passed, it will be wrapped in a function.  In either case the original chartlet will be returned so that calls may be chained.
+
+If **function_or_value** is omitted, then the a function will be returned, which  when called with a datum and datum_index, will return the value for the name property.
 
 ### Enter/Update/Exit Functions
 
@@ -145,7 +149,7 @@ This function maps a list of **parent_property_names** properties from the **par
 
 <a name="publishEventsTo" href="Chartlet#publishEventsTo">#</a> chartlet.**publishEventsTo(**dispatcher**)**
 
-This function causes the chartlet to dispatch all it's events to the provided dispatcher. Typically you will passs the dispatcher from a parent chartlet to a child chartlet to pass all it's events up stream.
+This function causes the chartlet to dispatch all it's events to the provided dispatcher. Typically you will pass the dispatcher from a parent chartlet to a child chartlet to pass all it's events up stream.
 
 ```javascript
 childChartlet.publishEventsTo(parentChartlet.getDispatcher());
