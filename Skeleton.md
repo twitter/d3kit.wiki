@@ -192,8 +192,8 @@ Calling this function will make the skeleton dispatch event *resize*. If you do 
 
 ### Events
 
-By default, the skeleton can dispatch these 3 events out-of-the-box.
+By default, the skeleton can dispatch these events out-of-the-box.
 
-* data - dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data. 
-* resize - dispatched whenever the dimension of the skeleton is changed. This could be due to changes in *width*, *height*, *margin* or *offset*.
-* options - dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object. 
+* **data** - dispatched whenever the data are set via ```skeleton.data(value)```. Note that it the skeleton does not watch for changes in the data. 
+* **resize** - dispatched whenever the dimension of the skeleton is changed. This could be due to changes in *width*, *height*, *margin* or *offset*.
+* **options** - dispatched whenever the options are set via ```skeleton.options(value)```. Note that it the skeleton does not watch for changes in the options Object. 
