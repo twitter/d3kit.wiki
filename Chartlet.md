@@ -8,7 +8,7 @@ Chartlets provide a way to break large, often entangled, chart code into smaller
 * named properties, who's values can be specified in the calling context
 * custom events, which can be handled in the calling context
 * support for transitions and other asynchronous action
-* ability to inherit properties from parent chartlets.
+* ability to inherit properties from parent chartlets
 
 ### How chartlets typically work
 
