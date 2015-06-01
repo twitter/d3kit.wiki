@@ -2,7 +2,9 @@
 
 ## d3Kit.Skeleton
 
-#### Getter functions
+* [new d3Kit.Skeleton](Skeleton#constructor) - construct a skeleton within the specified container.
+
+##### Getter functions
 
 * [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - return the names of custom events that this skeleton can dispatch.
 * [skeleton.getDispatcher](Skeleton#getDispatcher) - return the skeleton's internal event dispatcher.
@@ -12,7 +14,7 @@
 * [skeleton.getRootG](Skeleton#getRootG) - return the skeleton's root ```<g>``` element.
 * [skeleton.getSvg](Skeleton#getSvg) - return the skeleton's ```<svg>``` element.
 
-#### Getter/Setter functions
+##### Getter/Setter functions
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
@@ -27,7 +29,7 @@ If a value is passed these functions set the specified interval variable, otherw
 * [skeleton.autoResizeDetection](Skeleton#autoResizeDetection) - get/set auto-resize detection mode.
 * [skeleton.autoResizeToAspectRatio](Skeleton#autoResizeToAspectRatio) - get/set aspect ratio for auto-resizing.
 
-#### Other functions
+##### Other functions
 
 * [skeleton.on](Skeleton#on) - add an event listener to an event from this skeleton.
 * [skeleton.hasData](Skeleton#hasData) - return true if skeleton has data.
@@ -36,15 +38,19 @@ If a value is passed these functions set the specified interval variable, otherw
 * [skeleton.resizeToFitContainer](Skeleton#resizeToFitContainer): resize to fit the skeleton's container.
 * [skeleton.resizeToAspectRatio](Skeleton#resizeToAspectRatio): resize to specified aspect ratio.
 
-#### Events
+##### Events
 
 * [data](Skeleton#event_data) - dispatched whenever the data are set.
 * [options](Skeleton#event_options) - dispatched whenever the options are set.
 * [resize](Skeleton#event_resize) - dispatched whenever the dimension of the skeleton is changed.
 
+## d3Kit.Chartlet
+
+> Under construction
+
 ## d3Kit.LayerOrganizer
 
-* [new d3Kit.LayerOrganizer](LayerOrganizer#constructor) - construct a layer organizer for the specified container
-* [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container
-* [layers.get](LayerOrganizer#get) - get a layer by name
-* [layers.has](LayerOrganizer#has) - check if there is a layer with specified name
+* [new d3Kit.LayerOrganizer](LayerOrganizer#constructor) - construct a layer organizer for the specified container.
+* [layers.create](LayerOrganizer#create) - create layers of ```<g>``` within the container.
+* [layers.get](LayerOrganizer#get) - get a layer by name.
+* [layers.has](LayerOrganizer#has) - check if there is a layer with specified name.
