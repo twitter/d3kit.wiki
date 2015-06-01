@@ -44,11 +44,13 @@ Returns a d3 selection that is the skeleton's ```<svg>``` element.
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
-<a name="data" href="Skeleton#data">#</a> skeleton.**data**(*[data:Any]*)
+<a name="data" href="Skeleton#data">#</a> skeleton.**data**(*[data:Any][, doNotDispatch:Boolean]*)
 
 Get/Set the data for this skeleton. ```data``` can be any value.
 
-<a name="options" href="Skeleton#options">#</a> skeleton.**options**(*[options:Object]*)
+Calling ```skeleton.data(value)``` will make the skeleton dispatch event *data*. If you do not want to dispatch the *data* event, you can pass *true* as the second argument (```skeleton.data(value, true)```) to suppress the event.
+
+<a name="options" href="Skeleton#options">#</a> skeleton.**options**(*[options:Object][, doNotDispatch:Boolean]*)
 
 Get/Set the options for this skeleton. The input options will merge with current options and override any field with the same key. When the skeleton was created, these are the default options:
 
@@ -61,6 +63,8 @@ var DEFAULT_OPTIONS = {
 };
 ```
 
+Calling ```skeleton.options(value)``` will make the skeleton dispatch event *options*. If you do not want to dispatch the *options* event, you can pass *true* as the second argument (```skeleton.options(value, true)```) to suppress the event.
+
 <a name="margin" href="Skeleton#margin">#</a> skeleton.**margin**(*[margin:Object]*)
 
 Get/Set the margin for this skeleton. The input margin will merge with current margin and override any field with the same key. The ```margin``` object can have up to four keys: *top*, *bottom*, *left* and *right*.
@@ -69,7 +73,8 @@ Get/Set the margin for this skeleton. The input margin will merge with current m
 
 Get/Set the offset for this skeleton. By default the root ```<g>``` will have half-pixel offset [0.5, 0.5], which is a small trick to provide sharp edges. See the second answer in this [StackOverflow question](http://stackoverflow.com/questions/7589650/drawing-grid-with-jquery-svg-produces-2px-lines-instead-of-1px) for more explanation. However, if this become an issue and you would like to remove the offset, you can override it. ```offset``` is an Array ```[xOffset, yOffset]```
 
-* **width([value:Number])** -
+<a name="width" href="Skeleton#width">#</a> skeleton.**offset**(*[value:Number][, doNotDispatch:Boolean]*)
+
 * **height([value:Number])** -
 * **dimension([dimension:Array])** -
 * **autoResize([mode:String/Boolean])** -
