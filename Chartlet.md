@@ -95,7 +95,7 @@ nodes
 
 ## Constructor
 
-<a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet**(**enterFunction, updateFuncton, exitFunction [, customEvents]**)
+<a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet(**enterFunction, updateFuncton, exitFunction [, *customEvents*]**)
 
 ### Getter Functions
 
