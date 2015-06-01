@@ -14,7 +14,7 @@ Creating a skeleton does all the basic groundwork for you before creating any ch
 
 <a name="getCustomEventNames" href="Skeleton#getCustomEventNames">#</a> skeleton.**getCustomEventNames**()
 
-Returns the list of custom events passed to the skeleton constructor.
+Returns the names of custom events that this skeleton can dispatch. The list of custom event names is passed to the skeleton constructor when you created the skeleton.
 
 <a name="getDispatcher" href="Skeleton#getDispatcher">#</a> skeleton.**getDispatcher**()
 
@@ -44,9 +44,27 @@ Returns a d3 selection that is the skeleton's ```<svg>``` element.
 
 If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
 
-* **data([data:Any])** -
-* **options([options:Object])** -
-* **margin([margin:Object])** -
+<a name="data" href="Skeleton#data">#</a> skeleton.**data**(*[data:Any]*)
+
+Get/Set the data for this skeleton. ```data``` can be any value.
+
+<a name="options" href="Skeleton#options">#</a> skeleton.**options**(*[options:Object]*)
+
+Get/Set the options for this skeleton, the input options will merge with current options and override any field with the same key. When the skeleton was created, these are the default options
+
+```
+var DEFAULT_OPTIONS = {
+  margin: {top: 30, right: 30, bottom: 30, left: 30},
+  offset: [0.5, 0.5],
+  defaultChartWidth:  720,
+  defaultChartHeight: 500
+};
+```
+
+<a name="margin" href="Skeleton#margin">#</a> skeleton.**margin**(*[margin:Object]*)
+
+Get/Set the margin for this skeleton, the input margin will merge with current margin and override any field with the same key. The ```margin``` object can have up to four keys *top*, *bottom*, *left* and *right*.
+
 * **offset([offset:Array])** -
 * **width([value:Number])** -
 * **height([value:Number])** -
@@ -57,8 +75,17 @@ If a value is passed these functions set the specified interval variable, otherw
 
 ### Other functions
 
-hasData: hasData,
-hasNonZeroArea: hasNonZeroArea,
-mixin: mixin,
-resizeToFitContainer: resizeToFitContainer,
-resizeToAspectRatio: resizeToAspectRatio
+on
+hasData
+hasNonZeroArea
+mixin
+resizeToFitContainer
+resizeToAspectRatio
+
+### Events
+
+By default, the skeleton can dispatch these 3 events out-of-the-box.
+
+* data
+* resize
+* options
