@@ -71,19 +71,19 @@ var data = d3.range(20).map(function(i) {
 var nodes = chart.getRootG().selectAll('g.node')
    .data(data);
 
-// handel enter case
+// handle enter case
 
 nodes.enter()
   .append('g')
   .classed('node', true)
   .call(circles.enter);
 
-// handel exit case
+// handle exit case
 
 nodes.exit()
   .call(circles.exit);
 
-// handel update case
+// handle update case
 
 nodes
   .attr('transform', function(d) {return 'translate(' + [xScale(d.x), yScale(d.y)] + ')';})
