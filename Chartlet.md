@@ -153,7 +153,7 @@ childChartlet.publishEventsTo(parentChartlet.getDispatcher());
 
 ### Events
 
-Chartlets dispatch a set of stock events to indicate completion of asynchronous activity in (enter)[Chartlet#enter], <a name="enter" href="Chartlet#enter">update</a>, or <a name="enter" href="Chartlet#enter">exit</a> exit activity.  This allows calling code to take action only after asynchronous activity has completed.  Also the author of the chartlet may add custom events as needed by that specific chartlet.
+Chartlets dispatch a set of stock events to indicate completion of asynchronous activity in [enter](Chartlet#enter), <a name="enter" href="Chartlet#enter">update</a>, or <a name="enter" href="Chartlet#enter">exit</a> exit activity.  This allows calling code to take action only after asynchronous activity has completed.  Also the author of the chartlet may add custom events as needed by that specific chartlet.
 
 <a name="on" href="Chartlet#on">#</a> chartlet.**on(**eventName, handlerFunction**)**
 
