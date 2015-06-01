@@ -153,9 +153,9 @@ childChartlet.publishEventsTo(parentChartlet.getDispatcher());
 
 ### Events
 
-Chartlets dispatch a set of stock events to indicate completion of asynchronous activity during calls to [enter](Chartlet#enter), [update](Chartlet#update) or [exit](Chartlet#exit).  This allows calling code to chain action only after such asynchronous activity has completed.  These stock events will be pass the d3 selection they were operating on.
+Chartlets dispatch a set of stock events to indicate completion of asynchronous activity during calls to [enter](Chartlet#enter), [update](Chartlet#update) or [exit](Chartlet#exit).  This allows calling code to chain action only after such asynchronous activity has completed.  These stock events will be pass the d3 **selection** they were operating on.
 
-Authors may also add custom events as needed for a specific chartlet.  Typically they would be passed the datum, datum_index associated with the event.
+Authors may also add custom events as needed for a specific chartlet.  If appropriate, the custom should be passed the **datum** and **datum_index* associated with the element which is the source of the event.
 
 <a name="on" href="Chartlet#on">#</a> chartlet.**on(**eventName, handlerFunction**)**
 
