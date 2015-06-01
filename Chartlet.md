@@ -107,7 +107,8 @@ Returns the list of custom events which a given chartlet might dispatch.
 
 Returns the value of a named property. Because this is called from inside the chartlet code, the datum and datum_index are passed in as parameters as they may be need to compute the property value.  This is the same as calling:
 
-```javascript chartlet.property('foo')(d, i)```
+```javascript
+chartlet.property('foo')(d, i)```
 
 <a name="property" href="Chartlet#property">#</a> chartlet.**property(name)**
 
