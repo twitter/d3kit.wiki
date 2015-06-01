@@ -5,7 +5,7 @@
 Chartlets provide a way to break large, often entangled, chart code into smaller, reusable components.  The [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) provides the most simple, stripped down, example. Chartlets can be constructed from other chartlets, or even recursively call themselves - see the [Sierpinski Chartlet](http://bl.ocks.org/treboresque/28476a3ae1297af52d95) example. Chartlets feature:
 
 * d3 enter/update/exit semantics
-* named properties, who's values can be specified in the calling context
+* named properties, who's values can are specified in the calling context
 * custom events, which can be handled in the calling context
 * support for transitions and other asynchronous action
 * ability to inherit properties from parent chartlets
@@ -57,7 +57,7 @@ function CircleChartlet() {
 
 ### Using a charlet:
 
-The following paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties are abstracted and that the chartlet's ```enter```, ```update```, and ```exit``` methods are called by the containing chart.
+The following paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties are abstracted and that the chartlet's ```enter()```, ```update()```, and ```exit()``` methods are called by the containing chart.
 
 ```javascript
 var circles = CircleChartlet()
