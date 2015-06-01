@@ -119,17 +119,17 @@ Returns a function, which when called with a datum and datum_index, will return 
 
 These functions are called typically using d3's [selection.call()](https://github.com/mbostock/d3/wiki/Selections#call) function to cause the chartlet code to execute.
 
-<a name="enter" href="Chartlet#enter">#</a> chartlet.**enter(***selection***)***
+<a name="enter" href="Chartlet#enter">#</a> chartlet.***enter(***selection***)***
 
-This call performs the actions which will cause the chartlet to add new elements.
+This call performs the actions which will cause the chartlet to add new elements to a chart.
 
 <a name="update" href="Chartlet#update">#</a> chartlet.***update(***selection***)***
 
-This call performs the actions which will cause the chartlet to update existing elements.
+This call performs the actions which will cause the chartlet to update existing elements in a chart.
 
 <a name="exit" href="Chartlet#exit">#</a> chartlet.***exit(***selection***)***
 
-This call performs the actions which will cause the chartlet to remove elements.
+This call performs the actions which will cause the chartlet to remove elements from a chart.
 
 ### Inheritance Functions
 
