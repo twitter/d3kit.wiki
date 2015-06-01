@@ -16,7 +16,7 @@
 
 ##### Getter/Setter functions
 
-If a value is passed these functions set the specified interval variable, otherwise these functions return the current value for that variable.
+If a value is passed these functions set the specified value to the variable, otherwise these functions return the current value for that variable.
 
 * [skeleton.data](Skeleton#data) - get/set the data.
 * [skeleton.options](Skeleton#options) - get/set the options.
