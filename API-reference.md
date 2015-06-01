@@ -4,7 +4,7 @@
 
 #### Getter functions
 
-* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the list of custom events from this skeleton.
+* [skeleton.getCustomEventNames](Skeleton#getCustomEventNames) - returns the names of custom events that this skeleton can dispatch.
 * [skeleton.getDispatcher](Skeleton#getDispatcher) - returns the skeleton's internal event dispatcher.
 * [skeleton.getInnerWidth](Skeleton#getInnerWidth) - returns the width of the skeleton without margin.
 * [skeleton.getInnerHeight](Skeleton#getInnerHeight) - returns the height of the skeleton without margin.
