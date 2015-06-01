@@ -57,7 +57,7 @@ function CircleChartlet() {
 
 ### Using a charlet:
 
-The following paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties provide abstracted access to these values inside the chartlet.  The the chartlet's ```enter()```, ```update()```, and ```exit()``` methods are called during those phases the containing chart.
+The following code paraphrases [Circle Chartlet](http://bl.ocks.org/treboresque/0f01e42fb3c9268d7105) to show how the chartlet might be used.  Note that the ```color``` and ```radius``` properties provide abstracted access to these values inside the chartlet.  The the chartlet's ```enter()```, ```update()```, and ```exit()``` methods are called during those phases the containing chart.
 
 ```javascript
 var radiusScale = d3.scale.linear().range([10, 50]);
