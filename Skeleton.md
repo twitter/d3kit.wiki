@@ -4,12 +4,16 @@
 
 Creating a skeleton does all the basic groundwork for you before creating any chart.
 
-<a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector*)
+<a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector*[, *options*[, *customEvents*]])
 
 ```selector``` can be
 
 * *CSS Selector* - A skeleton will be created within the first element that matches this CSS selector. Example usage: ```new d3Kit.Skeleton('#chart')```
 * *DOM element* - A skeleton will be created within this element. Usually a ```<div>``` is passed as an argument. Example usage: ```new d3Kit.Skeleton(document.getElementById('chart))```
+
+```options``` will override default options similar to calling ```skeleton.options(options)``` later.
+
+```customEvents``` will define the type of events that this skeleton can dispatch in addition to the default events.
 
 By calling ```new d3Kit.Skeleton(...)```, the following tasks are performed:
 
@@ -19,6 +23,8 @@ By calling ```new d3Kit.Skeleton(...)```, the following tasks are performed:
 * Creates [d3Kit.LayerOrganizer](LayerOrganizer) for the root ```<g>```
 * Provides function for setting the dimension, margin, etc.
 * When auto-resizing is enabled, will dispatch *resize* event when the container size changes.
+
+See this [bubble chart example](http://bl.ocks.org/kristw/75999459f1a34e05d580).
 
 ### Getter functions
 
