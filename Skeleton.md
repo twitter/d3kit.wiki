@@ -2,9 +2,18 @@
 
 ## d3Kit.Skeleton
 
-Creating a skeleton does all the basic groundwork for you before creating any chart. By calling ```new d3Kit.Skeleton(element)``` (element is usually a ```<div>```), the following tasks are performed:
+Creating a skeleton does all the basic groundwork for you before creating any chart. 
 
-* Creates ```<svg>``` in side the ```element```
+<a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector*)
+
+```selector``` can be
+
+* *CSS Selector* - A skeleton will be created within the first element that matches this CSS selector. Example usage: ```new d3Kit.Skeleton('#chart')```
+* *DOM element* - A skeleton will be created within this element. Usually a ```<div>``` is passed as an argument. Example usage: ```new d3Kit.Skeleton(document.getElementById('chart))```
+
+By calling ```new d3Kit.Skeleton(...)```, the following tasks are performed:
+
+* Creates ```<svg>``` in side the container (either an element matched by given CSS selector or a DOM element passed as an argument).
 * Creates ```<g>``` within the ```<svg>``` using d3's [margin convention](http://bl.ocks.org/mbostock/3019563). This ```<g>``` is called the root ```<g>``` and can be accessed via skeleton.getRootG() function.
 * Creates an event dispatcher using d3.dispatch for this skeleton with default events: *data*, *resize* and *options*.
 * Creates [d3Kit.LayerOrganizer](LayerOrganizer) for the root ```<g>```
