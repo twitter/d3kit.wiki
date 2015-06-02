@@ -48,28 +48,29 @@ If a value is passed to these functions, set the specified value to the variable
 
 * [new d3Kit.Chartlet](Chartlet#constructor) - construct a chartlet.
 
-### Getter Functions
+#### Getter Functions
 
 * [chartlet.getDispatcher](Chartlet#getDispatcher) - return chartlet's dispatcher.
 * [chartlet.getCustomEvents](Chartlet#getCustomEvents) - return chartlet's custom events.
 * [chartlet.getPropertyValue](Chartlet#getPropertyValue) - return a naked value for a charlet named property.
 
-### Getter/Setter Function
+#### Getter/Setter Function
 
 * [chartlet.property](Chartlet#property) - return function which will return a charlet named property value.
 
-### Enter/Update/Exit Functions
+#### Enter/Update/Exit Functions
 
 * [chartlet.enter](Chartlet#enter) - will cause the chartlet to add new elements to a chart.
 * [chartlet.update](Chartlet#update) - will cause the chartlet to update existing chart elements.
 * [chartlet.exit](Chartlet#exit) - will cause the chartlet to remove elements from the chart.
 
+#### Inheritance Functions
 
 * [chartlet.inheritPropertyFrom](Chartlet#inheritPropertyFrom) - map a named property for parent to child chartlet.
 * [chartlet.inheritPropertiesFrom](Chartlet#inheritPropertiesFrom) - map many named properties for parent to child chartet.
 * [chartlet.publishEventsTo](Chartlet#publishEventsTo) - dispatch child charlet events to parent chartlet.
 
-### Events
+#### Events
 
 * [chartlet.on](Chartlet#on) - bind charlet event to event handler.
 * [enterDone](Chartlet#enterDone) - fired when asynchronous activity in [Chartlet.enter](Chartlet#enter) has completed.
