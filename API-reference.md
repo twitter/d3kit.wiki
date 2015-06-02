@@ -46,27 +46,35 @@ If a value is passed to these functions, set the specified value to the variable
 
 ## d3Kit.Chartlet
 
-* [new d3Kit.Skeleton](Skeleton#constructor) - construct a chartlet.
+* [new d3Kit.Chartlet](Chartlet#constructor) - construct a chartlet.
 
 ### Getter Functions
 
-* [getDispatcher](Chartlet#getDispatcher) - return chartlet's dispatcher.
-* [getCustomEvents](Chartlet#getCustomEvents) - return chartlet's custom events.
-* [getPropertyValue](Chartlet#getPropertyValue) - return a naked value for a charlet named property.
+* [chartlet.getDispatcher](Chartlet#getDispatcher) - return chartlet's dispatcher.
+* [chartlet.getCustomEvents](Chartlet#getCustomEvents) - return chartlet's custom events.
+* [chartlet.getPropertyValue](Chartlet#getPropertyValue) - return a naked value for a charlet named property.
 
 ### Getter/Setter Function
 
-* [property](Chartlet#property) - return function which will return a charlet named property value.
+* [chartlet.property](Chartlet#property) - return function which will return a charlet named property value.
 
 ### Enter/Update/Exit Functions
 
-* [enter](Chartlet#enter) - will cause the chartlet to add new elements to a chart.
-* [update](Chartlet#update) - will cause the chartlet to update existing chart elements.
-* [exit](Chartlet#exit) - will cause the chartlet to remove elements from the chart.
+* [chartlet.enter](Chartlet#enter) - will cause the chartlet to add new elements to a chart.
+* [chartlet.update](Chartlet#update) - will cause the chartlet to update existing chart elements.
+* [chartlet.exit](Chartlet#exit) - will cause the chartlet to remove elements from the chart.
 
 
-* [](Chartlet#) - .
-* [](Chartlet#) - .
+* [chartlet.inheritPropertyFrom](Chartlet#inheritPropertyFrom) - map a named property for parent to child chartlet.
+* [chartlet.inheritPropertiesFrom](Chartlet#inheritPropertiesFrom) - map many named properties for parent to child chartet.
+* [chartlet.publishEventsTo](Chartlet#publishEventsTo) - dispatch child charlet events to parent chartlet.
+
+### Events
+
+* [chartlet.on](Chartlet#on) - bind charlet event to event handler.
+* [enterDone](Chartlet#enterDone) - fired when asynchronous activity in [Chartlet.enter](Chartlet#enter) has completed.
+* [updateDone](Chartlet#updateDone) - fired when asynchronous activity in [Chartlet.update](Chartlet#update) has completed.
+* [exitDone](Chartlet#exitDone) - fired when asynchronous activity in [Chartlet.exit](Chartlet#exit) has completed.
 
 ## d3Kit.LayerOrganizer
 
