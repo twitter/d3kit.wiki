@@ -82,3 +82,5 @@ If a value is passed to these functions, set the specified value to the variable
 ## d3Kit.helper
 
 * [d3Kit.helper.debounce](Helper#debounce) - debounce function.
+* [d3Kit.helper.extend](Helper#extend) - Merge the contents of two or more objects together into the first object.
+* [d3Kit.helper.deepExtend](Helper#deepExtend) - Recursively merge the contents of two or more objects together into the first object.
