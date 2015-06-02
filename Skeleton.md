@@ -4,7 +4,7 @@
 
 Creating a skeleton does all the basic groundwork for you before creating any chart.
 
-<a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector*[, *options*[, *customEvents*]])
+<a name="constructor" href="Skeleton#constructor">#</a> new **d3Kit.Skeleton**(*selector:String/DOMElement*[, *options:Object*[, *customEvents:Array*]])
 
 ```selector``` can be
 

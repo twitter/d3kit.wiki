@@ -58,3 +58,7 @@ If a value is passed these functions set the specified value to the variable, ot
 ## d3Kit.factory
 
 * [d3Kit.factory.createChart](Factory#createChart) - create a reusable chart and return a constructor function.
+
+## d3Kit.helper
+
+* [d3Kit.helper.debounce](Helper#debounce) - debounce function.
