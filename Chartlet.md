@@ -93,6 +93,13 @@ nodes
   .call(circles.update);
 ```
 
+## Constructor
+
+<a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet(**enterFunction, updateFuncton, exitFunction [, *customEventNames*]**)**
+
+This creates a new chartlet with the specified **[enterFunction](Chartlet#enter)**,
+**[updateFunction](Chartlet#update)** and **[exitFunction](Chartlet#exit)**.  An optional list of **customEventNames** may be passed which are used to configure the chartlet's dispatcher.
+
 ### Getter Functions
 
 <a name="getDispatcher" href="Chartlet#getDispatcher">#</a> chartlet.**getDispatcher()**
@@ -110,20 +117,6 @@ Returns the value of a named property. This is typically called from inside the 
 ```javascript
 chartlet.property('foo')(datum, datum_index);
 ```
-
-## Constructor
-
-<a name="constructor" href="Chartlet#constructor">#</a> new **d3Kit.Chartlet**(**enter_function, update_functon, exit_function [, *customEvents*]**)
-
-* *CSS Selector* - A skeleton will be created within the first element that matches this CSS selector. Example usage: ```new d3Kit.Skeleton('#chart')```
-* *DOM element* - A skeleton will be created within this element. Usually a ```<div>``` is passed as an argument. Example usage: ```new d3Kit.Skeleton(document.getElementById('chart))```
-
-```options``` will override default options similar to calling ```skeleton.options(options)``` later.
-
-```customEvents``` will define the type of events that this skeleton can dispatch in addition to the default events.
-
-By calling ```new d3Kit.Skeleton(...)```, the following tasks are performed:
-
 
 ### Getter/Setter Function
 

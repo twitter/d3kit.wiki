@@ -16,7 +16,7 @@
 
 ##### Getter/Setter functions
 
-If a value is passed these functions set the specified value to the variable, otherwise these functions return the current value for that variable.
+If a value is passed to these functions, set the specified value to the variable, otherwise these functions return the current value for that variable.
 
 * [skeleton.data](Skeleton#data) - get/set the data.
 * [skeleton.options](Skeleton#options) - get/set the options.
@@ -46,7 +46,27 @@ If a value is passed these functions set the specified value to the variable, ot
 
 ## d3Kit.Chartlet
 
-> Under construction
+* [new d3Kit.Skeleton](Skeleton#constructor) - construct a chartlet.
+
+### Getter Functions
+
+* [getDispatcher](Chartlet#getDispatcher) - return chartlet's dispatcher.
+* [getCustomEvents](Chartlet#getCustomEvents) - return chartlet's custom events.
+* [getPropertyValue](Chartlet#getPropertyValue) - return a naked value for a charlet named property.
+
+### Getter/Setter Function
+
+* [property](Chartlet#property) - return function which will return a charlet named property value.
+
+### Enter/Update/Exit Functions
+
+* [enter](Chartlet#enter) - will cause the chartlet to add new elements to a chart.
+* [update](Chartlet#update) - will cause the chartlet to update existing chart elements.
+* [exit](Chartlet#exit) - will cause the chartlet to remove elements from the chart.
+
+
+* [](Chartlet#) - .
+* [](Chartlet#) - .
 
 ## d3Kit.LayerOrganizer
 
