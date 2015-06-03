@@ -74,8 +74,8 @@ Get/Set the options for this skeleton. The input options will merge with current
 var DEFAULT_OPTIONS = {
   margin: {top: 30, right: 30, bottom: 30, left: 30},
   offset: [0.5, 0.5],
-  defaultChartWidth:  720,
-  defaultChartHeight: 500
+  initialWidth:  720,
+  initialHeight: 500
 };
 ```
 
