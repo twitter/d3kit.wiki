@@ -1,4 +1,4 @@
-[[Home]]
+**[[Home]]**
 
 [[Getting started]]
 
@@ -6,7 +6,11 @@
 
 [[Developing d3Kit]]
 
-[[API Reference]]
+
+***
+
+
+**[[API Reference]]**
 
 * [[Skeleton]]
 * [[Chartlet]]
