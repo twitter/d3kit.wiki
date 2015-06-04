@@ -6,6 +6,7 @@
 * [d3Kit.Skeleton](http://bl.ocks.org/kristw/7eef5cb21f3dfc1c0a4c)
 * [Dot in a box](http://bl.ocks.org/treboresque/f839966214cf66627df6)
 * [Bubble Chart](http://bl.ocks.org/kristw/75999459f1a34e05d580)
+* [Bar Chart](http://bl.ocks.org/kristw/9ecc2d17061cadbe3707) compared to Mike Bostock's original [Bar Chart](http://bl.ocks.org/mbostock/3885304)
 
 ##### Factory
 * [Sunburst Tree](http://bl.ocks.org/treboresque/211c0b6fadd0e3a2dd05)
