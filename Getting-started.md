@@ -9,6 +9,12 @@ Its only dependency is [d3.js](http://d3js.org/).
 bower install d3kit
 ```
 
+or
+
+```
+npm install d3kit
+```
+
 ### Add to your project
 
 #### Choice 1. Simple script tag
