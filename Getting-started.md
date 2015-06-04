@@ -3,19 +3,21 @@
 d3Kit supports AMD (RequireJS), CommonJS (Browserify) and can also work without any.
 Its only dependency is [d3.js](http://d3js.org/).
 
-### Get the package
+### Download the library
 
 ```
 bower install d3kit
 ```
 
-### Choice 1. Simple script tag
+### Add to your project
+
+#### Choice 1. Simple script tag
 
 ```
 <script src="d3Kit.min.js"></script>
 ```
 
-### Choice 2: AMD
+#### Choice 2: AMD
 
 ```
 require.config({
@@ -29,7 +31,7 @@ require(['d3', 'd3Kit'], function(d3, d3Kit) {
 });
 ```
 
-### Choice 3: Browserify
+#### Choice 3: Browserify
 
 ```
 var d3Kit = require('path/to/d3Kit');
