@@ -22,13 +22,13 @@
   grunt
 ```
 
-- Run unit test
+- Run unit test. This will run once, then watch for file changes and re-run the tests automatically.
 
 ```
-grunt karma
+grunt test
 ```
 
-- Build library once
+- Build library once (will create files in the dist folder)
 
 ```
 grunt build
