@@ -95,7 +95,7 @@ Calling ```skeleton.offset(value)``` will make the skeleton dispatch event *resi
 
 <a name="width" href="Skeleton#width">#</a> skeleton.**width**([*value:Number*[*, doNotDispatch:Boolean*]])
 
-Get/Set the total width for this skeleton. The innerWidth of the chart will be recomputed using this formula:
+Get/Set the total width for this skeleton. The innerWidth of the chart will be automatically recomputed using this formula:
 
 ```
 innerWidth = skeleton.width() - skeleton.options().margin.left - skeleton.options().margin.right;
@@ -105,10 +105,10 @@ Calling ```skeleton.width(value)``` will make the skeleton dispatch event *resiz
 
 <a name="height" href="Skeleton#height">#</a> skeleton.**height**([*value:Number*[*, doNotDispatch:Boolean*]])
 
-Get/Set the total height for this skeleton. The innerHeight of the chart will be recomputed using this formula:
+Get/Set the total height for this skeleton. The innerHeight of the chart will be automatically recomputed using this formula:
 
 ```
-innerHeight = skeleton.height() - skeleton.options().margin.left - skeleton.options().margin.right;
+innerHeight = skeleton.height() - skeleton.options().margin.top - skeleton.options().margin.bottom;
 ```
 
 Calling ```skeleton.height(value)``` will make the skeleton dispatch event *resize*. If you do not wish to dispatch the *resize* event, you can pass *true* as the second argument (```skeleton.height(value, true)```) to suppress the event.
