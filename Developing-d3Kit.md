@@ -10,8 +10,8 @@
 2) Load development tool and javascript dependencies:
 
 ```
-  npm install
-  bower install
+npm install
+bower install
 ```
 
 ### Normal workflow
@@ -19,7 +19,7 @@
 - Run grunt to automatically build the D3Kit distribution when one of the source files has changed.
 
 ```
-  grunt
+grunt
 ```
 
 - Run unit test. This will run once, then watch for file changes and re-run the tests automatically.
@@ -37,5 +37,21 @@ grunt build
 - See all available grunt tasks:
 
 ```
-  grunt --help
+grunt --help
+```
+
+### Releasing
+
+Use one of these commands to build, bump version and publish to both npm and bower.
+
+```
+grunt publish:patch // will add version by 0.0.1
+grunt publish:minor // will add version by 0.1
+grunt publish:major // will add version by 1
+```
+
+#### Debugging version bump
+
+```
+grunt bump --dry-run
 ```
