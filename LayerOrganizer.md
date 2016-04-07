@@ -2,16 +2,16 @@
 
 ## d3Kit.LayerOrganizer
 
-A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` to layer your visual elements. This utility will let you create nested layers easily. For example,
+A utility for creating layers from a given config. If you have a habit of creating many ```<g>``` or other tags to layer your visual elements. This utility will let you create nested layers easily. For example,
 
-```
+```javascript
 var layers = new d3Kit.LayerOrganizer(d3.select('svg'));
 layers.create([{'highlight': 'cursor'}, {'graph': ['axis','content']}]);
 ```
 
 will give you
 
-```
+```html
 <svg>
   <g class="highlight-layer">
     <g class="cursor-layer"></g>
@@ -25,15 +25,17 @@ will give you
 
 and you can access a d3 selection of each layer by its name.
 
-```
+```javascript
 layers.get('highlight.cursor'); // a d3 selection of <g class="cursor-layer"></g>
 ```
 
+This was originally written to support just `<g>` but since version 1.1.0 we have added support for other tags. Just specify the tag name in the constructor.
+
 #### Functions
 
-<a name="constructor" href="LayerOrganizer#constructor">#</a> new **d3Kit.LayerOrganizer**(*container*)
+<a name="constructor" href="LayerOrganizer#constructor">#</a> new **d3Kit.LayerOrganizer**(*container*[,tag])
 
-Construct a layer organizer for the specified ```container```. ```container``` is a d3 selection of one ```<svg>``` or ```<g>```.
+Construct a layer organizer for the specified ```container```. ```container``` is a d3 selection of `<svg>`, `<g>`, `<div>`, etc. You can specify *tag* such as `'div'` if you want to create layers of another thing that is not `<g>`
 
 <a name="create" href="LayerOrganizer#create">#</a> layers.**create**(*config*)
 
