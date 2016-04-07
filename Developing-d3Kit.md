@@ -42,16 +42,16 @@ grunt --help
 
 ### Releasing
 
-Use one of these commands to build, bump version and publish to both npm and bower.
+Use one of these commands to build, bump version and push tags (bower use tags to keep track of versions).
 
 ```
-grunt publish:patch // will add version by 0.0.1
-grunt publish:minor // will add version by 0.1
-grunt publish:major // will add version by 1
+npm version patch // will add version by 0.0.1
+npm version minor // will add version by 0.1
+npm version major // will add version by 1
 ```
 
-#### Debugging version bump
+If everything looks good, then
 
 ```
-grunt bump --dry-run
+npm publish
 ```
